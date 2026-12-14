@@ -1,0 +1,1297 @@
+{
+  "summary": {
+    "modelCount": 45,
+    "distinctImagePayloads": 49,
+    "buildingGrades": {
+      "B": 6,
+      "C": 126
+    }
+  },
+  "notes": "检测二进制结构、纹理可解码性、坐标和法线、三角索引、实例变换和文件归属。分区按表面顶点和实例锚点判断，树冠或构件端头可超出边界。",
+  "models": [
+    {
+      "file": "河北科技大学-全校区.glb",
+      "selection": {},
+      "bytes": 53740676,
+      "sha256": "e8a3bda9a9faa4f722d7908b6256be291b97f8405f40b8aeaf2b4027e4f2f174",
+      "meshes": 2458,
+      "materials": 619,
+      "images": 50,
+      "instances": 360373,
+      "batches": 1264,
+      "trianglesWithInstances": 7716716,
+      "surfaceAndAnchorExtent": [
+        [
+          -6100.0,
+          -0.294,
+          -6100.0
+        ],
+        [
+          6100.0,
+          82.013,
+          6100.0
+        ]
+      ]
+    },
+    {
+      "file": "单体/信息科学与工程学院.glb",
+      "selection": {
+        "name": "信息科学与工程学院",
+        "id": "1101610992"
+      },
+      "bytes": 9088296,
+      "sha256": "e56d35c81226e8581de598ffaf7a9d23a4d5d31055cd160d509e4e235812246f",
+      "meshes": 10,
+      "materials": 10,
+      "images": 6,
+      "instances": 3627,
+      "batches": 10,
+      "trianglesWithInstances": 43660,
+      "surfaceAndAnchorExtent": [
+        [
+          326.805,
+          -0.085,
+          318.764
+        ],
+        [
+          422.036,
+          18.35,
+          404.366
+        ]
+      ]
+    },
+    {
+      "file": "单体/公教楼A区.glb",
+      "selection": {
+        "name": "公共教学楼 A 区",
+        "id": "1100759795"
+      },
+      "bytes": 9068728,
+      "sha256": "634440165cfe5d4f210bb549737c18f3a48db85d9cb37aebd77d38fbfe04dbca",
+      "meshes": 13,
+      "materials": 13,
+      "images": 6,
+      "instances": 3053,
+      "batches": 23,
+      "trianglesWithInstances": 36692,
+      "surfaceAndAnchorExtent": [
+        [
+          182.844,
+          -0.085,
+          11.025
+        ],
+        [
+          263.54,
+          16.76,
+          43.579
+        ]
+      ]
+    },
+    {
+      "file": "单体/公教楼中央通廊.glb",
+      "selection": {
+        "name": "公教楼中央通廊",
+        "id": "1100760446"
+      },
+      "bytes": 9039552,
+      "sha256": "d8a7789d09a4cf164d707379b2b7dbe4049e22a8384e5a85f012e18fd31d0405",
+      "meshes": 26,
+      "materials": 25,
+      "images": 6,
+      "instances": 2010,
+      "batches": 36,
+      "trianglesWithInstances": 29672,
+      "surfaceAndAnchorExtent": [
+        [
+          151.182,
+          0.131,
+          -49.127
+        ],
+        [
+          182.818,
+          17.52,
+          63.082
+        ]
+      ]
+    },
+    {
+      "file": "单体/化学与制药工程学院.glb",
+      "selection": {
+        "name": "化学与制药工程学院",
+        "id": "1102271799"
+      },
+      "bytes": 9025228,
+      "sha256": "100422fd99b44116b8c547bf19376a8a47f96ad0755ab4c9fb96574306f835a3",
+      "meshes": 11,
+      "materials": 10,
+      "images": 6,
+      "instances": 2110,
+      "batches": 16,
+      "trianglesWithInstances": 25384,
+      "surfaceAndAnchorExtent": [
+        [
+          516.856,
+          -0.085,
+          283.63
+        ],
+        [
+          581.842,
+          17.839,
+          350.952
+        ]
+      ]
+    },
+    {
+      "file": "单体/南公共教学楼.glb",
+      "selection": {
+        "name": "南公共教学楼",
+        "id": "1101492128"
+      },
+      "bytes": 111772,
+      "sha256": "e0d57376d1f4a3a35ac1300918e030b46407939ed21724bf6b9ffc38069686cd",
+      "meshes": 11,
+      "materials": 10,
+      "images": 0,
+      "instances": 1811,
+      "batches": 24,
+      "trianglesWithInstances": 21852,
+      "surfaceAndAnchorExtent": [
+        [
+          -67.194,
+          -0.085,
+          435.577
+        ],
+        [
+          32.991,
+          17.08,
+          493.98
+        ]
+      ]
+    },
+    {
+      "file": "单体/南区中庭楼.glb",
+      "selection": {
+        "name": "南区中庭楼",
+        "id": "survey-south-court"
+      },
+      "bytes": 9107220,
+      "sha256": "63b0c9d80b604d52f73bb337d4cca9155aa8a0de3338a5d7cc6d63277ba80814",
+      "meshes": 10,
+      "materials": 10,
+      "images": 6,
+      "instances": 3927,
+      "batches": 22,
+      "trianglesWithInstances": 47222,
+      "surfaceAndAnchorExtent": [
+        [
+          176.904,
+          -0.085,
+          433.568
+        ],
+        [
+          266.591,
+          25.09,
+          518.027
+        ]
+      ]
+    },
+    {
+      "file": "单体/图书馆.glb",
+      "selection": {
+        "name": "图书馆（时间广场西侧）",
+        "id": "470198280"
+      },
+      "bytes": 785388,
+      "sha256": "90b63988cb06f12b1b35f0561825315e5971d3d4f52bb49933ccc34aa17321c2",
+      "meshes": 51,
+      "materials": 31,
+      "images": 6,
+      "instances": 5552,
+      "batches": 70,
+      "trianglesWithInstances": 68229,
+      "surfaceAndAnchorExtent": [
+        [
+          -77.894,
+          0.16,
+          94.44
+        ],
+        [
+          31.514,
+          39.21,
+          286.27
+        ]
+      ]
+    },
+    {
+      "file": "单体/学生公寓4B候选.glb",
+      "selection": {
+        "name": "学生公寓-4B",
+        "id": "1101501456"
+      },
+      "bytes": 4984500,
+      "sha256": "6c0c71639bc077191bcbd89b8d016c82f2779f5a45ca31eacc3c7246016a5add",
+      "meshes": 20,
+      "materials": 18,
+      "images": 3,
+      "instances": 5111,
+      "batches": 20,
+      "trianglesWithInstances": 61382,
+      "surfaceAndAnchorExtent": [
+        [
+          -324.744,
+          -0.085,
+          -122.082
+        ],
+        [
+          -256.046,
+          20.64,
+          -95.728
+        ]
+      ]
+    },
+    {
+      "file": "单体/实验中心.glb",
+      "selection": {
+        "name": "实验中心",
+        "id": "1101610994"
+      },
+      "bytes": 9030528,
+      "sha256": "d767473602e28e57cf61e742d633f8652f7598d7381fb43f64fff7ab82cfa2ba",
+      "meshes": 14,
+      "materials": 11,
+      "images": 6,
+      "instances": 2240,
+      "batches": 16,
+      "trianglesWithInstances": 26986,
+      "surfaceAndAnchorExtent": [
+        [
+          325.77,
+          0.077,
+          408.24
+        ],
+        [
+          510.04,
+          18.23,
+          527.93
+        ]
+      ]
+    },
+    {
+      "file": "单体/工程训练中心.glb",
+      "selection": {
+        "name": "工程训练中心",
+        "id": "engineering-training"
+      },
+      "bytes": 9090656,
+      "sha256": "21a2361fb80ac149bc4625f805110b245d09fadff711b4dbe9e59a39e8484585",
+      "meshes": 24,
+      "materials": 11,
+      "images": 6,
+      "instances": 3125,
+      "batches": 16,
+      "trianglesWithInstances": 37632,
+      "surfaceAndAnchorExtent": [
+        [
+          -330.875,
+          -0.085,
+          394.447
+        ],
+        [
+          -235.315,
+          17.51,
+          552.551
+        ]
+      ]
+    },
+    {
+      "file": "单体/环境科学与工程学院.glb",
+      "selection": {
+        "name": "环境科学与工程学院",
+        "id": "1102271798"
+      },
+      "bytes": 9016224,
+      "sha256": "210aced345a9f99a7241cd58bb5b74f9cba8f83b8273877a124e02b4082d70ba",
+      "meshes": 11,
+      "materials": 10,
+      "images": 6,
+      "instances": 1803,
+      "batches": 16,
+      "trianglesWithInstances": 21732,
+      "surfaceAndAnchorExtent": [
+        [
+          515.98,
+          -0.085,
+          228.607
+        ],
+        [
+          581.302,
+          17.839,
+          284.204
+        ]
+      ]
+    },
+    {
+      "file": "单体/电气工程学院.glb",
+      "selection": {
+        "name": "电气工程学院",
+        "id": "1101610991"
+      },
+      "bytes": 4859952,
+      "sha256": "d56b30d4d2583ecf269fb3201522ec9adcfc252cd11cb373930674ce17558128",
+      "meshes": 9,
+      "materials": 9,
+      "images": 3,
+      "instances": 2028,
+      "batches": 15,
+      "trianglesWithInstances": 24456,
+      "surfaceAndAnchorExtent": [
+        [
+          211.646,
+          -0.085,
+          312.802
+        ],
+        [
+          299.203,
+          18.35,
+          381.855
+        ]
+      ]
+    },
+    {
+      "file": "单体/第三学生餐厅.glb",
+      "selection": {
+        "name": "第三学生餐厅",
+        "id": "1101031008"
+      },
+      "bytes": 9032164,
+      "sha256": "0d591dfb140d3edb6dd2a91ad39f1b648f32f51a78632cb02cacb1a5684f053e",
+      "meshes": 15,
+      "materials": 13,
+      "images": 6,
+      "instances": 1623,
+      "batches": 13,
+      "trianglesWithInstances": 20336,
+      "surfaceAndAnchorExtent": [
+        [
+          -442.0,
+          -0.085,
+          285.559
+        ],
+        [
+          -363.519,
+          13.88,
+          362.0
+        ]
+      ]
+    },
+    {
+      "file": "单体/第二学生餐厅.glb",
+      "selection": {
+        "name": "第二学生餐厅",
+        "id": "1101034630"
+      },
+      "bytes": 4814784,
+      "sha256": "1c93a6b5c18394fb8f92c504b218061764f8c69981aab676f0ed5d4147dfd5f1",
+      "meshes": 12,
+      "materials": 11,
+      "images": 3,
+      "instances": 1043,
+      "batches": 16,
+      "trianglesWithInstances": 13580,
+      "surfaceAndAnchorExtent": [
+        [
+          -543.504,
+          -0.085,
+          -74.304
+        ],
+        [
+          -489.129,
+          10.16,
+          26.394
+        ]
+      ]
+    },
+    {
+      "file": "单体/纺织服装学院.glb",
+      "selection": {
+        "name": "纺织服装学院",
+        "id": "1101610990"
+      },
+      "bytes": 4852888,
+      "sha256": "a13e1e02b7f802d13696d13ca72406f20ffa4c4464c4da443b702559b1f0345d",
+      "meshes": 9,
+      "materials": 9,
+      "images": 3,
+      "instances": 1871,
+      "batches": 14,
+      "trianglesWithInstances": 22572,
+      "surfaceAndAnchorExtent": [
+        [
+          55.535,
+          -0.085,
+          437.517
+        ],
+        [
+          148.169,
+          18.35,
+          487.124
+        ]
+      ]
+    },
+    {
+      "file": "单体/艺术学院.glb",
+      "selection": {
+        "name": "艺术学院",
+        "id": "1101744436"
+      },
+      "bytes": 4883844,
+      "sha256": "50b7d8a43d43c86c9b6587a72fa9d090a4543ac5936256dff0e85cb9defb7963",
+      "meshes": 10,
+      "materials": 10,
+      "images": 3,
+      "instances": 1976,
+      "batches": 15,
+      "trianglesWithInstances": 24068,
+      "surfaceAndAnchorExtent": [
+        [
+          -113.649,
+          -0.085,
+          -312.51
+        ],
+        [
+          3.008,
+          17.88,
+          -246.3
+        ]
+      ]
+    },
+    {
+      "file": "单体/行政办公楼.glb",
+      "selection": {
+        "name": "办公楼",
+        "id": "1101223381"
+      },
+      "bytes": 9547404,
+      "sha256": "cb8722af357a8341789943da03ed25e6e3e3f16cd9ffb84c8be573d589eb48b3",
+      "meshes": 23,
+      "materials": 21,
+      "images": 8,
+      "instances": 8858,
+      "batches": 28,
+      "trianglesWithInstances": 106394,
+      "surfaceAndAnchorExtent": [
+        [
+          316.27,
+          0.09,
+          6.182
+        ],
+        [
+          406.432,
+          27.05,
+          130.634
+        ]
+      ]
+    },
+    {
+      "file": "单体/铁扬美术馆.glb",
+      "selection": {
+        "name": "铁扬美术馆",
+        "id": "1101503357"
+      },
+      "bytes": 11173356,
+      "sha256": "13724d8de17a932954ad62a73ec5c05e2bac0c1a6b425baa1723ed93a38ca740",
+      "meshes": 104,
+      "materials": 49,
+      "images": 13,
+      "instances": 9020,
+      "batches": 59,
+      "trianglesWithInstances": 138910,
+      "surfaceAndAnchorExtent": [
+        [
+          -27.8,
+          0.115,
+          -182.4
+        ],
+        [
+          56.883,
+          14.765,
+          -86.738
+        ]
+      ]
+    },
+    {
+      "file": "单体/铁狮子路连廊.glb",
+      "selection": {
+        "name": "铁狮子路连廊",
+        "id": "1101610993"
+      },
+      "bytes": 8939892,
+      "sha256": "d0199dd94d76e194b4f94df379cbf71a4ff18909332ec890def9b79937f06e3e",
+      "meshes": 11,
+      "materials": 11,
+      "images": 6,
+      "instances": 260,
+      "batches": 11,
+      "trianglesWithInstances": 3132,
+      "surfaceAndAnchorExtent": [
+        [
+          297.41,
+          0.36,
+          321.614
+        ],
+        [
+          331.26,
+          17.09,
+          335.319
+        ]
+      ]
+    },
+    {
+      "file": "单体/风雨操场.glb",
+      "selection": {
+        "name": "风雨操场",
+        "id": "1101223382"
+      },
+      "bytes": 4694144,
+      "sha256": "c67da9fcc0beb86dab5e065c3b85593de02d455060100929e634a0d3d0013722",
+      "meshes": 49,
+      "materials": 24,
+      "images": 9,
+      "instances": 1767,
+      "batches": 37,
+      "trianglesWithInstances": 35204,
+      "surfaceAndAnchorExtent": [
+        [
+          171.1,
+          -0.294,
+          -343.885
+        ],
+        [
+          277.8,
+          18.955,
+          -222.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/东门与校名石.glb",
+      "selection": {
+        "name": "东门入口",
+        "x": 648,
+        "z": 172,
+        "rx": 59,
+        "rz": 53
+      },
+      "bytes": 27457388,
+      "sha256": "ef3e77eb9eeef2c3cac06a3deab1b535c36cb964f8e182b590d6d691bc3b6205",
+      "meshes": 100,
+      "materials": 75,
+      "images": 28,
+      "instances": 5732,
+      "batches": 67,
+      "trianglesWithInstances": 217680,
+      "surfaceAndAnchorExtent": [
+        [
+          589.0,
+          -0.13,
+          119.0
+        ],
+        [
+          707.0,
+          14.049,
+          225.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/临水方亭与小桥.glb",
+      "selection": {
+        "name": "图书馆水榭",
+        "x": -155,
+        "z": 244,
+        "rx": 48,
+        "rz": 45
+      },
+      "bytes": 17768304,
+      "sha256": "687e2e83db3e76b30a41812bfb7a594fdd8ca008d41db7adb47bcd85d3c455ee",
+      "meshes": 192,
+      "materials": 72,
+      "images": 19,
+      "instances": 2960,
+      "batches": 71,
+      "trianglesWithInstances": 102421,
+      "surfaceAndAnchorExtent": [
+        [
+          -203.0,
+          -0.13,
+          199.0
+        ],
+        [
+          -107.0,
+          10.623,
+          289.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/主体育场与看台.glb",
+      "selection": {
+        "name": "主体育场",
+        "x": 493,
+        "z": -208,
+        "rx": 108,
+        "rz": 123
+      },
+      "bytes": 22375224,
+      "sha256": "a56b749a5420e493b1f4651196b8547772626b54adf4ad4e9412d0ef38a2776a",
+      "meshes": 104,
+      "materials": 52,
+      "images": 22,
+      "instances": 4949,
+      "batches": 72,
+      "trianglesWithInstances": 105921,
+      "surfaceAndAnchorExtent": [
+        [
+          385.0,
+          -0.13,
+          -331.0
+        ],
+        [
+          601.0,
+          23.61,
+          -85.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/信息学院与连廊.glb",
+      "selection": {
+        "name": "信息科学与工程学院",
+        "x": 373,
+        "z": 362,
+        "rx": 72,
+        "rz": 65
+      },
+      "bytes": 26864088,
+      "sha256": "2f1c91a5f727ad658f1598f08d0735e6f27476946e35092c8638b1b4410955f1",
+      "meshes": 148,
+      "materials": 75,
+      "images": 25,
+      "instances": 4923,
+      "batches": 89,
+      "trianglesWithInstances": 84950,
+      "surfaceAndAnchorExtent": [
+        [
+          301.0,
+          -0.13,
+          297.0
+        ],
+        [
+          445.0,
+          18.35,
+          427.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/公教楼与门廊.glb",
+      "selection": {
+        "name": "公共教学楼 A 区",
+        "x": 169,
+        "z": 10,
+        "rx": 113,
+        "rz": 93
+      },
+      "bytes": 27692728,
+      "sha256": "3614dca4b76048915d527dc1100e7dc66fa54714ddd338eed39bb239e9ae46a1",
+      "meshes": 136,
+      "materials": 92,
+      "images": 26,
+      "instances": 21283,
+      "batches": 119,
+      "trianglesWithInstances": 323858,
+      "surfaceAndAnchorExtent": [
+        [
+          56.0,
+          -0.13,
+          -83.0
+        ],
+        [
+          282.0,
+          17.52,
+          103.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/北门与车道.glb",
+      "selection": {
+        "name": "北门",
+        "x": 154,
+        "z": -491,
+        "rx": 54,
+        "rz": 63
+      },
+      "bytes": 25133648,
+      "sha256": "0bcc3c9253bc79dd7b065fbf80540e269a43d624617ddc46c7a88e9d4a539982",
+      "meshes": 90,
+      "materials": 73,
+      "images": 23,
+      "instances": 2528,
+      "batches": 81,
+      "trianglesWithInstances": 48645,
+      "surfaceAndAnchorExtent": [
+        [
+          100.0,
+          -0.13,
+          -554.0
+        ],
+        [
+          208.0,
+          18.35,
+          -428.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/南区中庭楼与院路.glb",
+      "selection": {
+        "name": "南区中庭楼",
+        "x": 221.79000000000002,
+        "z": 475.41,
+        "rx": 55.41560000000001,
+        "rz": 55.41560000000001
+      },
+      "bytes": 24656584,
+      "sha256": "18933a1326f03f47ff387679edf6839c202387470a2668660067d6c7e4eca0b2",
+      "meshes": 28,
+      "materials": 18,
+      "images": 15,
+      "instances": 3927,
+      "batches": 22,
+      "trianglesWithInstances": 48360,
+      "surfaceAndAnchorExtent": [
+        [
+          166.374,
+          -0.13,
+          419.994
+        ],
+        [
+          277.206,
+          25.09,
+          530.826
+        ]
+      ]
+    },
+    {
+      "file": "分区/南门导图位置.glb",
+      "selection": {
+        "name": "南门（导图标注）",
+        "x": -223,
+        "z": 557,
+        "rx": 49,
+        "rz": 45
+      },
+      "bytes": 26486908,
+      "sha256": "1aaa4426ee5ab96f7291b13d87c78efa48eb8639202b88fcc307f22ded728da8",
+      "meshes": 76,
+      "materials": 54,
+      "images": 25,
+      "instances": 981,
+      "batches": 66,
+      "trianglesWithInstances": 30770,
+      "surfaceAndAnchorExtent": [
+        [
+          -272.0,
+          -0.13,
+          512.0
+        ],
+        [
+          -174.0,
+          11.081,
+          602.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/图书馆与前坪.glb",
+      "selection": {
+        "name": "图书馆（时间广场西侧）",
+        "x": -70,
+        "z": 190,
+        "rx": 139,
+        "rz": 110
+      },
+      "bytes": 28592744,
+      "sha256": "0d73b8a8f1ea541b7b0c18a3edd7670ed3a2f8663fc5f0a2994fdf1eaf22b87d",
+      "meshes": 366,
+      "materials": 120,
+      "images": 30,
+      "instances": 14530,
+      "batches": 175,
+      "trianglesWithInstances": 386281,
+      "surfaceAndAnchorExtent": [
+        [
+          -209.0,
+          -0.13,
+          80.0
+        ],
+        [
+          69.0,
+          39.21,
+          300.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/实验中心院落.glb",
+      "selection": {
+        "name": "实验中心",
+        "x": 381,
+        "z": 464,
+        "rx": 77,
+        "rz": 69
+      },
+      "bytes": 26655728,
+      "sha256": "ce1374209285d09bd33cf63cc2f5810d71c5a536a598723a6d2f70818f66c431",
+      "meshes": 131,
+      "materials": 61,
+      "images": 22,
+      "instances": 3691,
+      "batches": 81,
+      "trianglesWithInstances": 66028,
+      "surfaceAndAnchorExtent": [
+        [
+          304.0,
+          -0.13,
+          395.0
+        ],
+        [
+          458.0,
+          18.23,
+          533.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/工程训练中心与实训房.glb",
+      "selection": {
+        "name": "工程训练中心",
+        "x": -284,
+        "z": 475,
+        "rx": 57,
+        "rz": 94
+      },
+      "bytes": 26447488,
+      "sha256": "1e4bfd6cd959f48930a501f58861bac9c8b6d8f6a2596169f0b328ef879cb40b",
+      "meshes": 78,
+      "materials": 49,
+      "images": 22,
+      "instances": 3866,
+      "batches": 51,
+      "trianglesWithInstances": 65866,
+      "surfaceAndAnchorExtent": [
+        [
+          -341.0,
+          -0.13,
+          381.0
+        ],
+        [
+          -227.0,
+          17.51,
+          569.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/时间广场.glb",
+      "selection": {
+        "name": "时间广场",
+        "x": 172.94,
+        "z": 186.245,
+        "rx": 102.5232,
+        "rz": 102.5232
+      },
+      "bytes": 22712312,
+      "sha256": "4a58c8c2604dd1a8272bc01b054b01211424717b6717018ff8a4bb45940e5c19",
+      "meshes": 129,
+      "materials": 58,
+      "images": 24,
+      "instances": 4570,
+      "batches": 72,
+      "trianglesWithInstances": 111763,
+      "surfaceAndAnchorExtent": [
+        [
+          70.417,
+          -0.13,
+          83.722
+        ],
+        [
+          275.463,
+          10.74,
+          288.768
+        ]
+      ]
+    },
+    {
+      "file": "分区/牧星湖与两岸.glb",
+      "selection": {
+        "name": "牧星湖",
+        "x": -101,
+        "z": -61,
+        "rx": 127,
+        "rz": 130
+      },
+      "bytes": 24384824,
+      "sha256": "97edd4668429c4c2718d37a812f624608e6c40bee192d04f457d4b11d61bcedc",
+      "meshes": 320,
+      "materials": 127,
+      "images": 30,
+      "instances": 21495,
+      "batches": 136,
+      "trianglesWithInstances": 622117,
+      "surfaceAndAnchorExtent": [
+        [
+          -228.0,
+          -0.13,
+          -191.0
+        ],
+        [
+          26.0,
+          14.605,
+          69.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/环境与化药学院.glb",
+      "selection": {
+        "name": "环境科学与工程学院",
+        "x": 552,
+        "z": 290,
+        "rx": 56,
+        "rz": 76
+      },
+      "bytes": 25172176,
+      "sha256": "b0a920686c8998b9461b453ec56bcd9d9acbc2e39ddef78eccfb7cfeb498d1ae",
+      "meshes": 78,
+      "materials": 68,
+      "images": 22,
+      "instances": 4497,
+      "batches": 81,
+      "trianglesWithInstances": 70750,
+      "surfaceAndAnchorExtent": [
+        [
+          496.0,
+          -0.13,
+          214.0
+        ],
+        [
+          608.0,
+          17.839,
+          366.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/生活广场.glb",
+      "selection": {
+        "name": "生活广场",
+        "x": -356,
+        "z": -40,
+        "rx": 63,
+        "rz": 56
+      },
+      "bytes": 26612256,
+      "sha256": "f7739f283e0eca5b4d257dbdca7af4e5d847ec87c50ca2a44c770a38788be534",
+      "meshes": 122,
+      "materials": 80,
+      "images": 23,
+      "instances": 5226,
+      "batches": 85,
+      "trianglesWithInstances": 122605,
+      "surfaceAndAnchorExtent": [
+        [
+          -419.0,
+          -0.13,
+          -96.0
+        ],
+        [
+          -293.0,
+          20.64,
+          16.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/第三学生餐厅与院落.glb",
+      "selection": {
+        "name": "第三学生餐厅",
+        "x": -397,
+        "z": 321,
+        "rx": 52,
+        "rz": 54
+      },
+      "bytes": 18834804,
+      "sha256": "27e5eedfa2a3915976491249e53437cdfe500a82db7f1b3cae43d3b077b04b87",
+      "meshes": 39,
+      "materials": 35,
+      "images": 16,
+      "instances": 1984,
+      "batches": 29,
+      "trianglesWithInstances": 33979,
+      "surfaceAndAnchorExtent": [
+        [
+          -449.0,
+          -0.13,
+          267.0
+        ],
+        [
+          -345.0,
+          13.88,
+          375.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/艺术学院与前院.glb",
+      "selection": {
+        "name": "艺术学院",
+        "x": -59,
+        "z": -297,
+        "rx": 80,
+        "rz": 88
+      },
+      "bytes": 26979564,
+      "sha256": "73cb10142a8f71a8cb8302e19325d0c8a931b103743e45497a67bf781c66a6fe",
+      "meshes": 131,
+      "materials": 78,
+      "images": 25,
+      "instances": 5689,
+      "batches": 78,
+      "trianglesWithInstances": 116789,
+      "surfaceAndAnchorExtent": [
+        [
+          -139.0,
+          -0.13,
+          -385.0
+        ],
+        [
+          21.0,
+          18.35,
+          -209.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/行政办公楼与前坪.glb",
+      "selection": {
+        "name": "办公楼",
+        "x": 361.35,
+        "z": 65.465,
+        "rx": 73.2654,
+        "rz": 73.2654
+      },
+      "bytes": 27129336,
+      "sha256": "0edd7409daf2b7a4bec5ee17de109437c7261380bc200ed7c03930f7330f2262",
+      "meshes": 78,
+      "materials": 48,
+      "images": 24,
+      "instances": 9721,
+      "batches": 45,
+      "trianglesWithInstances": 142182,
+      "surfaceAndAnchorExtent": [
+        [
+          288.085,
+          -0.13,
+          -7.8
+        ],
+        [
+          434.615,
+          27.05,
+          138.73
+        ]
+      ]
+    },
+    {
+      "file": "分区/西北侧门禁.glb",
+      "selection": {
+        "name": "西北侧门禁",
+        "x": -485,
+        "z": -484,
+        "rx": 33,
+        "rz": 52
+      },
+      "bytes": 26183688,
+      "sha256": "fee8648cd5b0513e97e03e34cda152e3560b36ff56de561afd43f901e3ba308f",
+      "meshes": 51,
+      "materials": 40,
+      "images": 22,
+      "instances": 509,
+      "batches": 27,
+      "trianglesWithInstances": 17437,
+      "surfaceAndAnchorExtent": [
+        [
+          -518.0,
+          -0.13,
+          -536.0
+        ],
+        [
+          -452.0,
+          10.96,
+          -432.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/西南篮球场.glb",
+      "selection": {
+        "name": "西南篮球场",
+        "x": -297,
+        "z": 322,
+        "rx": 69,
+        "rz": 71
+      },
+      "bytes": 21738972,
+      "sha256": "4191cbffe05b80ba7ab45120e49a035089e6ad9b03ea180dbeeb2f20671511d1",
+      "meshes": 84,
+      "materials": 51,
+      "images": 19,
+      "instances": 2986,
+      "batches": 34,
+      "trianglesWithInstances": 56607,
+      "surfaceAndAnchorExtent": [
+        [
+          -366.0,
+          -0.13,
+          251.0
+        ],
+        [
+          -228.0,
+          12.37,
+          393.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/西园红亭与北岸.glb",
+      "selection": {
+        "name": "图书馆西园红亭",
+        "x": -180,
+        "z": 137,
+        "rx": 43,
+        "rz": 41
+      },
+      "bytes": 27246284,
+      "sha256": "7e5b2621dab9e69a9e7399e83cfda574ff26aafdc0bf6e8470862e1fa240c50f",
+      "meshes": 126,
+      "materials": 68,
+      "images": 28,
+      "instances": 2310,
+      "batches": 62,
+      "trianglesWithInstances": 88062,
+      "surfaceAndAnchorExtent": [
+        [
+          -223.0,
+          -0.13,
+          96.0
+        ],
+        [
+          -137.0,
+          10.701,
+          178.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/西门.glb",
+      "selection": {
+        "name": "西门",
+        "x": -665,
+        "z": 191,
+        "rx": 57,
+        "rz": 63
+      },
+      "bytes": 26533132,
+      "sha256": "dc88c6377e1a4203b960de13cacfafa0b6d36a89f02418e4404f78efd11190c5",
+      "meshes": 141,
+      "materials": 69,
+      "images": 22,
+      "instances": 2424,
+      "batches": 68,
+      "trianglesWithInstances": 48120,
+      "surfaceAndAnchorExtent": [
+        [
+          -722.0,
+          -0.13,
+          128.0
+        ],
+        [
+          -608.0,
+          19.081,
+          254.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/铁扬美术馆与前院.glb",
+      "selection": {
+        "name": "铁扬美术馆",
+        "x": 4,
+        "z": -143,
+        "rx": 54,
+        "rz": 67
+      },
+      "bytes": 23162808,
+      "sha256": "4d891ab8464e90eb31aac09c3b0fac19ace8c97c1a6a5a4e00d02e5a83e24f56",
+      "meshes": 230,
+      "materials": 104,
+      "images": 27,
+      "instances": 10987,
+      "batches": 111,
+      "trianglesWithInstances": 203825,
+      "surfaceAndAnchorExtent": [
+        [
+          -50.0,
+          -0.13,
+          -210.0
+        ],
+        [
+          58.0,
+          16.76,
+          -76.0
+        ]
+      ]
+    },
+    {
+      "file": "分区/风雨操场与前坪.glb",
+      "selection": {
+        "name": "风雨操场",
+        "x": 223,
+        "z": -283,
+        "rx": 63,
+        "rz": 77
+      },
+      "bytes": 22326860,
+      "sha256": "48378526a1e670087ca62f3c270e052893445924ea3294fcc0699a50522ee1b4",
+      "meshes": 152,
+      "materials": 59,
+      "images": 25,
+      "instances": 2689,
+      "batches": 76,
+      "trianglesWithInstances": 70924,
+      "surfaceAndAnchorExtent": [
+        [
+          160.0,
+          -0.294,
+          -360.0
+        ],
+        [
+          286.0,
+          18.955,
+          -206.0
+        ]
+      ]
+    }
+  ]
+}

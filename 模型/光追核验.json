@@ -1,0 +1,660 @@
+{
+  "blendFile": "河北科技大学-可编辑.blend",
+  "blendSha256": "5be724d42ef4d70ca732164f05755d099dc2e6ee1ce156559a34bcd346bc5fe5",
+  "samples": 96,
+  "panoramas": 7,
+  "stills": 27,
+  "checkedSavedCounts": {
+    "1": 23,
+    "2": 11
+  },
+  "records": [
+    {
+      "key": "museum",
+      "title": "铁扬美术馆前院",
+      "kind": "panorama",
+      "file": "铁扬美术馆前院-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1239270,
+      "sha256": "2e7686ca4543fa526048c9b67a3a9aa092d2c03ddd4106a8420deaf1e8973c01",
+      "preview": "铁扬美术馆前院-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "10396eae31b468e2231f3507df413d931d15cedbdf23d850597b6991aac56268",
+      "lumaDeviation": 59.7
+    },
+    {
+      "key": "lake",
+      "title": "牧星湖南岸",
+      "kind": "panorama",
+      "file": "牧星湖南岸-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1826338,
+      "sha256": "ced9c5d164eb13c390111fe99bc761d4f4f4a8e0cd9dac7edca13977583f9d0f",
+      "preview": "牧星湖南岸-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "75eacd0f1fbc7d3391accd91509156b6ec3758843d5f82a5143dc16a3adbae20",
+      "lumaDeviation": 59.5
+    },
+    {
+      "key": "library",
+      "title": "图书馆西园",
+      "kind": "panorama",
+      "file": "图书馆西园-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1127039,
+      "sha256": "3f3c488d1b0fd542b478d6eec1396d797a76b846e1145e868363122f4965e607",
+      "preview": "图书馆西园-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "05b9ac582503ebdf19fe4ea7e6b9a25f1775bf498422f30ccb362a78726bc66e",
+      "lumaDeviation": 45.0
+    },
+    {
+      "key": "classroom",
+      "title": "公教楼南广场",
+      "kind": "panorama",
+      "file": "公教楼南广场-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1053014,
+      "sha256": "24b362df0ea48e34bd7296200f5f2a83d7aa7a2048de631832b8faba5a465dde",
+      "preview": "公教楼南广场-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "45e383e2a8258c51f69e4fefa8da2a3c242eaf60bb0228e9e97f8d7fa15b174c",
+      "lumaDeviation": 34.6
+    },
+    {
+      "key": "stadium",
+      "title": "主体育场",
+      "kind": "panorama",
+      "file": "主体育场-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1400449,
+      "sha256": "6e308470550270f0d698b12c975c1fa9099ee9a570d1e1cb14ccc8e1aa4c95fd",
+      "preview": "主体育场-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "a00921efecf79258c2eb8ca3cb2a05a71cd0f30ebf1d1184cb5b725e701259da",
+      "lumaDeviation": 52.8
+    },
+    {
+      "key": "westPano",
+      "title": "西门北侧天桥",
+      "kind": "panorama",
+      "file": "西门北侧天桥-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1154038,
+      "sha256": "73de5c2837863d8561ba08c6b4f5959837eb27bf8ece891447dad6644d2a22a0",
+      "preview": "西门北侧天桥-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "73b01f5359729881df493d567d3f3682fe7c1fd4873ae8fa96e280297a24eeb5",
+      "lumaDeviation": 56.2
+    },
+    {
+      "key": "gardenPano",
+      "title": "西园临水方亭",
+      "kind": "panorama",
+      "file": "西园临水方亭-4K全景.jpg",
+      "size": [
+        4096,
+        2048
+      ],
+      "bytes": 1743544,
+      "sha256": "b08591a250b7a591663b9700c69fd45a86f1ec478823537048165009ebb51fb4",
+      "preview": "西园临水方亭-2K全景.jpg",
+      "previewSize": [
+        2048,
+        1024
+      ],
+      "previewSha256": "dd607045490678ee6bc5abd6dd894d628e69c65b77e27696255472d9ef1952e3",
+      "lumaDeviation": 53.9
+    },
+    {
+      "key": "teaching",
+      "title": "公教楼正门",
+      "kind": "still",
+      "file": "公教楼正门-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8372248,
+      "sha256": "e26989097a9f5e8184d218f009113fd8f9ba2532075e5862111424585c8e3713",
+      "preview": "公教楼正门-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "ed2040e5f4532f9cc97ad052860d4593bd910813e53dd6e94e9512b3ee0db7f3",
+      "lumaDeviation": 42.0
+    },
+    {
+      "key": "museum",
+      "title": "铁扬美术馆前院",
+      "kind": "still",
+      "file": "铁扬美术馆前院-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8585637,
+      "sha256": "2a8d8ae93485e57138fbbe6bb5a602c6a6cde8506b54cb2ffd0cd2016963faa3",
+      "preview": "铁扬美术馆前院-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "0fdcc69459ad818555e99320aaf906bc2df5c8962a9a632d0b50b392bab61154",
+      "lumaDeviation": 34.5
+    },
+    {
+      "key": "gate",
+      "title": "东门校名石",
+      "kind": "still",
+      "file": "东门校名石-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 9067430,
+      "sha256": "343dda2cbc14d2bcca2c903fa1b758fc9d1eca2dac457a4ea0db15904ce2b8c2",
+      "preview": "东门校名石-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "31e7855f6b377c2c0fa1067770ecdcd57ec1b5f3c8736dbf8f64e282b475b4d1",
+      "lumaDeviation": 57.2
+    },
+    {
+      "key": "library",
+      "title": "图书馆西侧",
+      "kind": "still",
+      "file": "图书馆西侧-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 9499617,
+      "sha256": "6648a395da7da102709d42c076316c728af367a91dec3c766ac9ee701a26fd99",
+      "preview": "图书馆西侧-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "4caed5a0ba83e98658ded385b478fb2216bc071fa78bb7dd12b5f178642c8a99",
+      "lumaDeviation": 71.7
+    },
+    {
+      "key": "lake",
+      "title": "牧星湖南岸",
+      "kind": "still",
+      "file": "牧星湖南岸-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 10795354,
+      "sha256": "fd1d69d192d440acc9565c0492f5b7a630644f6be9b39d631284537671068c2c",
+      "preview": "牧星湖南岸-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "4e2fb742f6f8cbb82d5b2afa35362250963f1e4ad05d414f1d0c5a2b62e7261e",
+      "lumaDeviation": 51.1
+    },
+    {
+      "key": "plaza",
+      "title": "时间广场",
+      "kind": "still",
+      "file": "时间广场-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 7872811,
+      "sha256": "18e9c099ab91ec8ebe34bcf5f3801205b32960adb1aa55f6a9a2f595965d94ff",
+      "preview": "时间广场-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "7e52513ff19f567d1d4859d37d3bded6387e39a2ed7e222e4e66383dd65c0c91",
+      "lumaDeviation": 45.9
+    },
+    {
+      "key": "north",
+      "title": "北门",
+      "kind": "still",
+      "file": "北门-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 10024700,
+      "sha256": "387e0aa1d17d752df5ced49213e4af1353a6e3e6fbf17f6fb4be66ace0e53078",
+      "preview": "北门-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "fb50705b3c6e0171a44e2001041a6c825682bfaa103b0362ff94849a2535a636",
+      "lumaDeviation": 44.6
+    },
+    {
+      "key": "office",
+      "title": "行政办公楼",
+      "kind": "still",
+      "file": "行政办公楼-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 9439145,
+      "sha256": "3f5252c2fef73f9de357566c466fd64ba372b9b13e99c859ad97ee1c4425de22",
+      "preview": "行政办公楼-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "98f27b9b79cd3507c8cc2bf746bb723033415c21d6d567e42cd6c8527b4c93d8",
+      "lumaDeviation": 56.2
+    },
+    {
+      "key": "gym",
+      "title": "风雨操场",
+      "kind": "still",
+      "file": "风雨操场-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8233118,
+      "sha256": "9eb79c62f99f847b7af293f6be37940c97eb8b2f98b5657a06246e6d8532db9c",
+      "preview": "风雨操场-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "bc1cd39210a0c1107cfd212f6aa0607d5191a86ce0d9f735d00e3cd64694668e",
+      "lumaDeviation": 56.3
+    },
+    {
+      "key": "dorm",
+      "title": "学生公寓 4B 候选",
+      "kind": "still",
+      "file": "学生公寓 4B 候选-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 9315669,
+      "sha256": "a063fad44f67b4bc65b6eedf6fc9a7e456a735d4af8faab1038763c95635b738",
+      "preview": "学生公寓 4B 候选-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "6c2b26ebdc1662998f4e3e90eaecbc2150093ac5744a40fe8973af18470ff67f",
+      "lumaDeviation": 73.0
+    },
+    {
+      "key": "stadium",
+      "title": "主体育场西看台",
+      "kind": "still",
+      "file": "主体育场西看台-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 7610134,
+      "sha256": "ab63cebbf3233991a481cbfe0fe79429c0b83f9c4cc20d6e12a84148119c3577",
+      "preview": "主体育场西看台-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "34e4628a6ee759feb4b622fd35eaaaa87b3e9fa468ca91f1944223ef283103ff",
+      "lumaDeviation": 44.3
+    },
+    {
+      "key": "market",
+      "title": "科大生活广场",
+      "kind": "still",
+      "file": "科大生活广场-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8672586,
+      "sha256": "7bb5682a2cd7177f5fea90e95e979e5e6ef7f692b6c76d214a7956ea777ff80c",
+      "preview": "科大生活广场-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "ac23ec6efc4366246235b72111b4f6a1cae6c8cf480f60fce0bbfb0cfc9fc6ac",
+      "lumaDeviation": 44.3
+    },
+    {
+      "key": "all",
+      "title": "裕翔街校区鸟瞰",
+      "kind": "still",
+      "file": "裕翔街校区鸟瞰-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11755565,
+      "sha256": "6d036d1a92f7de889262fa25ec7cf518a31cd2b5fbf9e0d2f6e6174c30726dda",
+      "preview": "裕翔街校区鸟瞰-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "3d12e8e7bce4140b7b842d7c4269e2a649926405a8a3551838039d734a54cbff",
+      "lumaDeviation": 30.9
+    },
+    {
+      "key": "west",
+      "title": "西门斜俯视",
+      "kind": "still",
+      "file": "西门斜俯视-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 10241154,
+      "sha256": "bdce73bcd7744c5b7720d284ab2a6cb347b9a5d71dbf010655f12e003012d8a2",
+      "preview": "西门斜俯视-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "ecf2851278e0d69f8830d3e65ba6734dfcbb05219fadfa33c7a12a3dd3c0f1fa",
+      "lumaDeviation": 55.2
+    },
+    {
+      "key": "crossing",
+      "title": "建设南大街天桥",
+      "kind": "still",
+      "file": "建设南大街天桥-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11992220,
+      "sha256": "20ecdb2ec5c951071f52b36024b4551ba2e82c5d91b3edc909762d5486054492",
+      "preview": "建设南大街天桥-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "b6c0903576859eac66decb1f28151f7ece738cb49722a06e1738cfd8dfd38d69",
+      "lumaDeviation": 38.5
+    },
+    {
+      "key": "training",
+      "title": "工程训练中心",
+      "kind": "still",
+      "file": "工程训练中心-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11745239,
+      "sha256": "5342bc8203e5ff67ef1d838e38ec83a1a435d6db1e570139c5cf96f1632c03bf",
+      "preview": "工程训练中心-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "e6f77f77d91e72a1fec229e07d770a1b61f1bbd0d4cd383bec4ae1d14a8c7f37",
+      "lumaDeviation": 34.8
+    },
+    {
+      "key": "newGarden",
+      "title": "临水方亭",
+      "kind": "still",
+      "file": "临水方亭-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 9329894,
+      "sha256": "5da817e25cbe0995e96cd2c8a6bc7f1251e38612d356f23d5af19fefd99aac95",
+      "preview": "临水方亭-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "09d94851f464433c2979ed7f19eeddf758bfcbdb1b004e56d536af934b658446",
+      "lumaDeviation": 56.2
+    },
+    {
+      "key": "westGardens",
+      "title": "西园树阵与石桥",
+      "kind": "still",
+      "file": "西园树阵与石桥-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 12419785,
+      "sha256": "90bf6a8e7f4f3625d1965e761ee346f2cba7968d199283bf00950850d9189868",
+      "preview": "西园树阵与石桥-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "8beeaaf52aa230958c5fa568f3c8382162373044681a11ab0a13e729d018133f",
+      "lumaDeviation": 53.7
+    },
+    {
+      "key": "artRoof",
+      "title": "艺术学院院落",
+      "kind": "still",
+      "file": "艺术学院院落-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11640066,
+      "sha256": "8d71b795bf03550df8dd7a44a5ff76e2d7b0c287054f32c04aaee8e82662845c",
+      "preview": "艺术学院院落-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "7937f3e0c18f304bfc1780a2970a0315bd8a47fd6eed5985fd8243494182d4aa",
+      "lumaDeviation": 39.2
+    },
+    {
+      "key": "diningHall",
+      "title": "三餐转角门廊",
+      "kind": "still",
+      "file": "三餐转角门廊-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8160486,
+      "sha256": "ad4f618734b632166275c63127b4a395fa01f760303fd58bcfd290743b670879",
+      "preview": "三餐转角门廊-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "d3e341a8d5dd4ac777e4c627924b05d2be8d9b0f7a14fa796b58dd512da175e4",
+      "lumaDeviation": 57.4
+    },
+    {
+      "key": "experiment",
+      "title": "实验中心院落",
+      "kind": "still",
+      "file": "实验中心院落-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11219040,
+      "sha256": "150eea884952f0bf23b6a16fb2a53416767c2cc9dbaa6c93b6babe1cb81e1e75",
+      "preview": "实验中心院落-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "f76e4832e569fc8e5c158b9e2b259ac596137d9848af50249bb8c0c86a3655a9",
+      "lumaDeviation": 36.3
+    },
+    {
+      "key": "labFacade",
+      "title": "环境学院西立面",
+      "kind": "still",
+      "file": "环境学院西立面-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8243765,
+      "sha256": "dbca01b001effff8d0eca990b4db7c83bda07d10eac09e5152804ba9fcdc5209",
+      "preview": "环境学院西立面-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "923363e3fe491c77d18f5e6edcf0fe30345e76ffdcb4a16ffef04128ceb42004",
+      "lumaDeviation": 55.5
+    },
+    {
+      "key": "southCourt",
+      "title": "南区中庭楼",
+      "kind": "still",
+      "file": "南区中庭楼-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11406619,
+      "sha256": "fa72fa06f77a9518abe05cc51630e88612b4ddc33020f9034d44bbb0b0cf7d37",
+      "preview": "南区中庭楼-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "6b32a2080549f6e34d8650ca1f5983158658403ad83bbad14944dc5e9f3209b2",
+      "lumaDeviation": 41.7
+    },
+    {
+      "key": "northLabs",
+      "title": "北区院楼",
+      "kind": "still",
+      "file": "北区院楼-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 11358803,
+      "sha256": "7fa9f3326cf3c509b0f0405292734a7f685d87b4dc872049ae5bda69824d1d73",
+      "preview": "北区院楼-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "c8fe9583381b6a78845aabfde3edea5f3c2163e4e78530637ec9b354b7827cde",
+      "lumaDeviation": 39.5
+    },
+    {
+      "key": "southPlace",
+      "title": "南门导图位置",
+      "kind": "still",
+      "file": "南门导图位置-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8265763,
+      "sha256": "3c474d3de872db1e0b96c7f7cdb871f2a9d7a755f9581cf6a0e65f1169f4c90c",
+      "preview": "南门导图位置-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "846443dfaf7d5706dc47bc5d837bfcb42ddff57a8dd42db8391464343a28e78e",
+      "lumaDeviation": 54.4
+    },
+    {
+      "key": "streetCars",
+      "title": "西区车棚",
+      "kind": "still",
+      "file": "西区车棚-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 8861853,
+      "sha256": "4a176bbd645e568d40402aabbde2b30d9df5b1a5e6ef1ee2343f7b885a4b0c67",
+      "preview": "西区车棚-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "8e2cd5758c94459e2ef0bf066df6cb0aa1762551730a22b9c98dba0dea573b42",
+      "lumaDeviation": 54.6
+    },
+    {
+      "key": "southAerial",
+      "title": "南区全景",
+      "kind": "still",
+      "file": "南区全景-Cycles.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 12659399,
+      "sha256": "7a4567a0356fae304398ec16b36f061ac97abeb33ee67bcab7d4348d89fee812",
+      "preview": "南区全景-光影对照.jpg",
+      "previewSize": [
+        1800,
+        1012
+      ],
+      "previewSha256": "c8fe41191a9d936b2f243381ebb4ee564951726673ca9ff76c58024ac064c282",
+      "lumaDeviation": 36.4
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,32 @@
+{
+  "blend": "河北科技大学-可编辑.blend",
+  "blender": "5.0.0 Alpha",
+  "engine": "CYCLES",
+  "samples": 96,
+  "cameras": 34,
+  "panoramas": [
+    "主体育场 · 360°",
+    "公教楼南广场 · 360°",
+    "图书馆西园 · 360°",
+    "牧星湖南岸 · 360°",
+    "西园临水方亭 · 360°",
+    "西门北侧天桥 · 360°",
+    "铁扬美术馆前院 · 360°"
+  ],
+  "matchedViews": 27,
+  "maxErrorEyeMetresAxisDegVerticalFovDeg": [
+    0.0,
+    1.839e-05,
+    1.84e-06
+  ],
+  "panoramaMaxEyeMetresAxisDeg": [
+    0.0,
+    2.317e-05
+  ],
+  "packs": 51,
+  "missingImages": [],
+  "materialCount": 619,
+  "geonodesBatches": 1264,
+  "instanceCount": 360373,
+  "issues": []
+}

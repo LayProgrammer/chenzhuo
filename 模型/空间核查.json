@@ -1,0 +1,36 @@
+{
+  "issues": [],
+  "entries": 176,
+  "buildingRecords": 132,
+  "localRecords": 9,
+  "approaches": 5,
+  "searchDestinations": 176,
+  "maxSearchMs": 25.5,
+  "trees": 3876,
+  "campusRoads": 158,
+  "additionalDrives": 21,
+  "roadSamples": 112572,
+  "walkUnderConnectors": 5,
+  "parkBridges": 4,
+  "parkBridgeSamples": 469,
+  "teachingLandingM": 3.41,
+  "gymLandingM": 4.412,
+  "streetBridge": {
+    "checks": 1388,
+    "peakM": 6.624,
+    "maxStepM": 0.154
+  },
+  "activity": {
+    "people": 64,
+    "walkingRoutes": 12,
+    "runningLanes": 4,
+    "activitySamples": 7680,
+    "nearestTreeM": 1.367
+  },
+  "meshes": 3388,
+  "instancesIncludingShadows": 379388,
+  "firstView": {
+    "calls": 2012,
+    "triangles": 2674142
+  }
+}
