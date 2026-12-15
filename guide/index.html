@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjNkMzYiLz48cGF0aCBmaWxsPSIjZjFjZDkxIiBkPSJNOCAxM2g0OHY2SDh6TTEyIDIyaDQwdjVIMTJ6TTE2IDMwaDMydjVIMTZ6Ii8+PHBhdGggZmlsbD0iI2ZmZjhlOCIgZD0iTTEyIDE4aDZ2MzNoLTZ6bTM0IDBoNnYzM2gtNnpNMjMgMzBoNHYyMGgtNHptMTQgMGg0djIwaC00ek03IDUyaDUwdjNIN3oiLz48L3N2Zz4=">
+<link rel="canonical" href="https://layprogrammer.github.io/chenzhuo/guide/">
+<meta name="description" content="选一辆车，找一位讲解员，或者从一张路线明信片走进校园。">
+<meta property="og:title" content="科大，出发！ · 环校探索图鉴">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://layprogrammer.github.io/chenzhuo/guide/">
+<meta property="og:description" content="选一辆车，找一位讲解员，或者从一张路线明信片走进校园。">
+<meta property="og:image" content="https://layprogrammer.github.io/chenzhuo/film/poster.jpg">
+<meta property="og:image:alt" content="从北门进入河北科技大学三维校园，科大，见一面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科大，出发！ · 环校探索图鉴</title>
+<style>
+:root{--ink:#102d3b;--blue:#0b2432;--muted:#50646a;--green:#126358;--gold:#ffda8b;--paper:#f6f5ef;--line:#cdd8d1;--p:clamp(20px,5.4vw,96px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:30px}
+body{margin:0;line-height:1.7;color:var(--ink);font:16px/1.7 "Microsoft YaHei UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper)}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{border:0;cursor:pointer;background:none;padding:0}
+:focus-visible{outline:3px solid #219989;outline-offset:3px}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.24}
+h2{font-size:clamp(30px,3.2vw,56px);letter-spacing:-.02em}
+h3{font-size:clamp(22px,2.1vw,34px)}
+small,.note{font-size:14px}
+p{color:var(--muted)}
+[hidden]{display:none!important}
+.wrap{max-width:1620px;margin:auto;padding-inline:var(--p)}
+header{background:var(--blue);color:white}
+header .wrap,.brand,nav,.row,.buttons,.ribbon,.cap{display:flex;align-items:center}
+header .wrap{justify-content:space-between;height:74px}
+.brand{gap:13px;font-weight:700;letter-spacing:.035em}
+.brand svg{width:38px;height:38px;color:var(--gold)}
+.brand small{font:600 11px/1.1 Arial;letter-spacing:.23em;color:#b4ccc8;display:block;margin-top:3px}
+nav{gap:clamp(19px,3.3vw,62px);font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{background:#15354a url('north.jpg') center 48% / cover no-repeat;isolation:isolate;color:white;position:relative}
+.hero::before,.shot:before{content:"";position:absolute;inset:0;z-index:-1}
+.hero:before{background:linear-gradient(90deg,#031b2ef2,#042336a9 29%,#06192c10 58%,transparent),linear-gradient(0deg,#071d2f70,transparent 38%)}
+.hero .wrap{min-height:clamp(545px,49vw,790px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-block:64px}
+.tag{display:flex;align-items:center;gap:13px;color:var(--green);font-size:14px;font-weight:700;letter-spacing:.08em;margin-bottom:18px}
+.tag::before{content:"";height:2px;width:34px;background:currentColor}
+.hero .tag,.dark .tag{color:var(--gold)}
+h1{font-size:clamp(64px,6.3vw,106px);letter-spacing:-.045em;margin-left:-.035em}
+.hero p{color:#f6f7f9;font-size:clamp(16px,1.3vw,22px);margin:26px 0 38px;line-height:1.94}
+.buttons{flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);min-height:50px;padding:12px 22px;gap:16px;color:white;font-size:15px;font-weight:650;border-radius:8px}
+.btn::after{content:'↗';font:600 18px/1 Arial}
+.btn.alt{background:none;border:1px solid #b3c0bb;color:var(--ink)}
+.dark .btn,.hero .btn{background:var(--gold);color:var(--blue)}
+.hero .btn.alt,.dark .btn.alt{background:#102c3bb0;color:#fff;border-color:#fff7}
+.btn:hover{background:var(--green);color:white;border-color:var(--green)}
+.ribbon{padding-block:24px;gap:26px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.ribbon span{font-weight:600;font-size:15px}
+kbd{font:700 14px/1.24 'Segoe UI',sans-serif;background:white;color:var(--green);padding:4px 10px;border:1px solid #bccdc8;border-radius:6px;box-shadow:0 2px 0 #becdc8;margin-right:9px}
+section.wrap,.dark>.wrap{padding-block:clamp(56px,6.3vw,104px)}
+.row,.cap{justify-content:space-between;gap:16px}
+.row{align-items:flex-end;margin-bottom:36px}
+.row p{max-width:59ch}
+.row>.jump{white-space:nowrap;flex:none;color:var(--green)}
+.jump{font-size:15px;font-weight:650;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.jump:hover{color:#a54e19}
+.kicker{margin-top:14px;line-height:1.85}
+h2+p{margin-top:14px}
+.grid{display:grid;gap:clamp(18px,2vw,34px);grid-template-columns:repeat(3,minmax(0,1fr))}
+.screen,.shot{position:relative;display:block;width:100%;overflow:hidden;border-radius:14px}
+.screen img{transition:transform .28s}
+.screen:after{content:'⤢';color:white;font:22px/36px Arial;position:absolute;right:11px;bottom:11px;background:#0a2136a1;width:36px;border-radius:50%;opacity:.8}
+.screen:hover img{transform:scale(1.025)}
+.screen:hover:after{background:var(--green)}
+figcaption{padding-top:18px}
+figcaption strong{font-size:20px;line-height:1.4;margin-bottom:9px;display:block}
+figcaption p{font-size:15px;line-height:1.84}
+.dark{background:linear-gradient(125deg,#0b2433,#123b45);color:white}
+.dark p{color:#b6d1d4}
+.dark .row>.jump{color:var(--gold)}
+.ride-stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:clamp(26px,4vw,80px);align-items:center}
+#drive{aspect-ratio:1.6;object-fit:cover}
+#cars{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:32px}
+#cars button{padding:10px 9px 12px;background:#a9edfb0b;border:1px solid #b7dfdf29;border-radius:12px;line-height:1.3;color:#d9e7ea;font-size:14px;font-weight:600}
+#cars img{width:min(100%,148px);margin:0 auto 6px;aspect-ratio:528/312;object-fit:contain}
+#cars button:hover,#cars [aria-pressed=true]{background:#ffdb8824;border-color:#ffda8e;color:var(--gold)}
+#carname{font-size:clamp(32px,3.4vw,54px)}
+#count{display:block;color:var(--gold);margin:0 0 15px;font-weight:650}
+#facts{margin-top:17px;max-width:29em}
+#profile{display:flex;gap:10px;margin:25px 0 7px}
+#profile button{flex:1;padding:12px 7px;border-radius:10px;background:#03141f66;color:#c9dadc;line-height:1.5;border:1px solid transparent;font-size:13px}
+#profile b{display:block;font:600 28px/1.5 Arial,sans-serif}
+#profile button[aria-pressed=true]{background:#ffda8b1c;border-color:#ffda8b95;color:var(--gold)}
+#profile button:hover{border-color:var(--gold)}
+#pacer{margin:12px 0 26px;font-size:14px;line-height:1.9}
+#pacer strong{color:#e4f1eb}
+.story-main{padding-block:46px;border-block:1px solid var(--line);display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:clamp(24px,4vw,80px)}
+.byline{color:var(--green);font-weight:600;font-size:15px;margin-bottom:13px;display:flex;gap:12px;align-items:center}
+#personpic{width:52px;height:52px;object-fit:cover;border-radius:50%;background:var(--line)}
+#tale{margin:18px 0 12px;line-height:1.9}
+#sideline{margin-block:10px;font-size:15px}
+details summary{font-weight:600;color:var(--green);font-size:14px;cursor:pointer}
+#refs a{display:block;font-size:14px;color:#214b68;text-decoration:underline;text-underline-offset:3px;margin-block:9px}
+.story-main .buttons{margin-top:25px}
+#witness{aspect-ratio:1.6}
+#place{font-size:16px;font-weight:600}
+.cap{margin-top:14px}
+.arrows{display:flex;gap:9px}
+.arrows button{font:22px/38px Arial;border-radius:50%;width:40px;border:1px solid #26594577}
+.arrows button:hover{background:var(--green);color:white}
+.filters{display:flex;align-items:center;gap:12px;margin:36px 0 24px}
+.filters strong{margin-right:auto;font-size:20px}
+select,input{border-radius:9px;border:1px solid #c2cfc9;background:#fffdf8;padding:10px 14px;font-size:15px}
+input{width:min(32vw,320px)}
+#people{display:grid;grid-template-columns:repeat(auto-fill,minmax(214px,1fr));gap:11px;max-height:464px;overflow:auto;scrollbar-color:#8bad9e #e8ece6;padding:4px 8px 8px 3px}
+#people button{display:flex;align-items:center;text-align:left;gap:12px;border-radius:12px;padding:9px;border:1px solid var(--line);background:#fffcf8}
+#people img{width:65px;height:72px;object-fit:cover;border-radius:7px;flex:none}
+#people strong{font-size:15px;display:block;line-height:1.5}
+#people small{font-size:13px;color:var(--muted)}
+#people button[aria-pressed=true],#people button:hover{background:#e4f1e8;border-color:var(--green)}
+.trails{display:grid;grid-template-columns:1fr 1.2fr;gap:5%;align-items:center;margin-top:72px;background:#e3eae3;padding:clamp(20px,3.2vw,54px);border-radius:19px}
+.trails p{margin-top:13px}
+.trails .jump{margin-top:16px;display:inline-block}
+#itinerary{margin-block:26px;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#itinerary button{background:#fffdf8;border-radius:6px;padding:7px 12px;font-weight:600;font-size:14px}
+#itinerary button[aria-pressed=true],#itinerary button:hover{background:var(--green);color:white}
+#itinerary span{color:var(--green)}
+#card{aspect-ratio:1.5}
+.postcard{position:relative;transform:rotate(-1.5deg);box-shadow:0 18px 32px #173e4626}
+.postcard .screen{border-radius:0}
+#routes{width:100%;max-width:340px;font-weight:650;margin-top:16px}
+#snapshots{border-top:1px solid var(--line)}
+.last{display:grid;grid-template-columns:1.4fr 1fr;gap:5%;align-items:center}
+.phones{display:grid;gap:12px;grid-template-columns:1fr 1fr 1fr}
+.phones img{aspect-ratio:390/844}
+.last strong{display:block;font-size:20px;margin:22px 0 9px}
+.last p{font-size:15px}
+.footer{padding-block:40px;background:var(--blue);color:#e3efed}
+.footer .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.footer strong{margin-right:auto}
+.footer a{font-size:14px;text-decoration:underline;text-underline-offset:5px}
+.footer a:hover{color:var(--gold)}
+dialog{overflow:auto;border:0;padding:0;color:white;background:#0c2332;max-width:96vw;max-height:96dvh;border-radius:13px;box-shadow:0 20px 66px #0007}
+dialog::backdrop{background:#061621ce}
+dialog>img{width:auto;max-width:94vw;max-height:84dvh;object-fit:contain;margin:auto}
+dialog .cap{min-width:min(310px,93vw);margin:0;gap:12px;flex-wrap:wrap;padding:12px 18px;font-size:14px}
+dialog a{color:var(--gold);margin-left:auto}
+dialog button{color:white;font-size:16px;background:#ffffff24;border-radius:7px;padding:6px 16px}
+html:has(dialog[open]){overflow:hidden}
+@media(max-width:965px){
+ :root{--p:26px}
+ header .wrap{height:66px}
+ .ribbon{gap:16px}.ribbon span{font-size:14px}
+ .ride-stage,.story-main{grid-template-columns:1fr 1fr;gap:24px}
+ #cars{gap:6px}#cars button{font-size:13px;padding-inline:4px}
+ .btn{padding-inline:16px;gap:8px}
+ .story-main{align-items:start}
+ .story-main figure{position:sticky;top:20px}
+ .last{gap:3%}
+}
+@media(max-width:740px){
+ :root{--p:20px}
+ header .wrap{height:62px}.brand{font-size:14px;gap:8px}.brand small{font-size:9px}.brand svg{width:31px}
+ nav{font-size:13px;gap:16px}nav a:first-child,nav a:last-child{display:none}
+ .hero{background-position:86% top;background-size:auto 70%;background-color:var(--blue)}
+ .hero:before{background:linear-gradient(0deg,var(--blue) 32%,#0b2432cb 43%,transparent 64%)}
+ .hero .wrap{min-height:685px;justify-content:end;padding-block:318px 35px}
+ .hero .tag{font-size:12px;margin-bottom:13px}
+ h1{font-size:clamp(46px,12vw,64px)}
+ .hero p{font-size:15px;margin:15px 0 24px;line-height:1.8}
+ .buttons{gap:9px}.btn{font-size:14px;min-height:45px;padding:10px 14px;gap:8px}
+ .ribbon{display:grid;grid-template-columns:1fr 1fr;padding-block:21px;gap:14px 5px}
+ .ribbon span{font-size:13px}kbd{margin-right:5px;font-size:13px;padding-inline:7px}
+ .grid,.ride-stage,.story-main,.trails,.last{grid-template-columns:1fr;gap:28px}
+ .row{display:block;margin-bottom:24px}
+ .row .jump{display:inline-block;margin-top:16px}
+ figcaption p{font-size:14px}figcaption{padding-top:13px}
+ .row p,.kicker{font-size:15px}
+ .tag{margin-bottom:13px}
+ #cars{grid-template-columns:repeat(4,1fr);gap:8px;margin-top:22px}
+ #cars button{font-size:12px;padding-inline:2px}
+ #profile{margin:17px 0 0}
+ #count{margin-bottom:8px}
+ .story-main{padding-block:22px}.story-main figure{position:static}
+ #people{grid-template-columns:repeat(2,1fr);gap:7px;max-height:430px}
+ #people button{gap:8px;padding:7px;min-width:0}
+ #people strong{font-size:13px}#people img{width:38px;height:52px}
+ .filters{flex-wrap:wrap;gap:8px}.filters strong{width:100%;font-size:18px;margin-bottom:5px}
+ input{width:100%;min-width:0;flex:1}select,input{padding-inline:9px;font-size:14px}
+ .trails{margin-top:50px}.last p{font-size:14px}.phones{gap:6px}
+ .footer .wrap{gap:18px}.footer strong{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.screen img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="../" aria-label="返回校园首页"><svg aria-hidden="true" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m2 21 19-19 19 19-19 19zM10 25V18h6v10h10V15h5v10M12 13h11v8h-3"/></svg>
+  <span>河北科技大学<small>CAMPUS GUIDE · 03</small></span></a>
+  <nav aria-label="本页导览"><a href="#tips">快速上手</a><a href="#garage">车库</a><a href="#guide">讲解员</a><a href="#route">路线</a><a href="#snapshots">摄影</a></nav>
+</div></header>
+<main id="start">
+  <section class="hero"><div class="wrap">
+    <span class="tag">裕翔街校区　/　环校探索图鉴</span>
+    <h1>科大，出发！</h1>
+    <p>沿侍郎房路骑进校园，或直接去湖边听故事。<br>7 种车、48 位讲解员，陪你走过 9 条路线。</p>
+    <div class="buttons"><a class="btn" href="../#play">从北门开始</a><a class="btn alt" href="../#tour">进入三维漫游</a></div>
+  </div></section>
+  <div class="wrap"><div class="ribbon" aria-label="自由探索键位">
+    <span><kbd>WASD</kbd>移动</span><span><kbd>Shift</kbd>冲刺</span>
+    <span><kbd>T</kbd>瞬移</span><span><kbd>M</kbd>地图找车</span>
+    <span><kbd>F</kbd>上下车</span><span><kbd>E</kbd>听讲解</span>
+  </div></div>
+  <section class="wrap" id="tips">
+    <div class="row"><div><div class="tag">01　/　快速上手</div><h2>先去美术馆，再到牧星湖</h2></div>
+      <a class="btn" href="../#play/1101503357">直达前院</a></div>
+    <div class="grid">
+      <figure><button class="screen" data-view><img loading="lazy" src="map.jpg" alt="校区地图与瞬移选点"></button><figcaption><strong>选好目的地，再按一次 T</strong><p>输入「铁扬美术馆」或「苏柠」，选择地点。点导航可以沿路去，确认瞬移就会到前院。</p></figcaption></figure>
+      <figure><button class="screen" data-view><img loading="lazy" src="museum.jpg" alt="铁扬美术馆的入口与讲解员苏柠"></button><figcaption><strong>看见挂着工作证的同学了吗？</strong><p>走到她身边按 E。你会听到美术馆从设计到布展的故事，也能打开校方原文。</p></figcaption></figure>
+      <figure><button class="screen" data-view><img loading="lazy" src="lake.jpg" alt="牧星湖边，江晚正在讲解"></button><figcaption><strong>去湖边，问问湖名的来历</strong><p>点「瞬移到牧星湖」，再按 E 和江晚交谈。想换个视角，点「在这里漫游」就能切到原三维场景。</p></figcaption></figure>
+    </div>
+  </section>
+  <section class="dark" id="garage"><div class="wrap">
+    <div class="row"><div><div class="tag">02　/　环校车库</div><h2>今天想骑哪一辆？</h2><p>240 辆车分布在 48 处地标周边。选中车型，可直接到车旁按 F 上车。</p></div>
+    <button class="jump" data-full="环校车库.jpg">看全部车型和速度</button></div>
+    <div class="ride-stage">
+      <button class="screen" data-view><img id="drive" src="drive-rover.jpg" alt="观光车实机驾驶" loading="lazy"></button>
+      <div aria-live="polite">
+        <span id="count"></span><h3 id="carname"></h3>
+        <p id="facts"></p>
+        <div id="profile" aria-label="预览速度档"></div>
+        <p id="pacer"></p>
+        <div class="buttons"><a id="driveNow" class="btn">到车旁</a><button class="btn alt" data-full="fleet.jpg">地图找车</button></div>
+      </div>
+    </div>
+    <div id="cars" aria-label="可选车型"></div>
+    <p class="kicker note">这里展示游戏内最高速度，单位为米／秒。进游戏按 Esc，在「操作设置」里切换档位。空格制动，停车后可下车或瞬移，车会留在原地。</p>
+  </div></section>
+  <section class="wrap" id="guide">
+    <div class="row"><div><div class="tag">03　/　校园故事</div><h2>48 位讲解员，48 段科大往事</h2>
+      <p>两种模式都能到同一处地标听讲解。在这页先读一段，或到场景里按 E 找他聊聊。</p></div>
+      <button class="jump" data-full="48位讲解员.jpg">查看 48 人图鉴</button></div>
+    <div class="story-main" id="selected">
+      <figure><button class="screen" data-view><img id="witness" src="story-01.jpg" alt="三维漫游 · 风雨操场" loading="lazy"></button>
+        <div class="cap"><span id="place"></span><div class="arrows"><button aria-label="上一位" id="prev">←</button><button aria-label="下一位" id="next">→</button></div></div>
+      </figure>
+      <div aria-live="polite">
+        <div class="byline"><img id="personpic" alt=""><span id="by"></span></div>
+        <h3 id="headline"></h3><p id="tale"></p>
+        <details id="detail"><summary>在附近看什么 · 校方资料</summary><p id="sideline"></p><div id="refs"></div></details>
+        <div class="buttons"><a class="btn" id="playHere">从这里探索</a><a id="tourHere" class="btn alt">在这里漫游</a></div>
+      </div>
+    </div>
+    <div class="filters">
+      <strong id="number">全部地点</strong>
+      <label hidden for="q">搜索地点、讲解员或故事</label><input id="q" type="search" placeholder="搜地点、讲解员或故事" maxlength="36">
+      <select id="category" aria-label="地点分类"><option value="">全部分类</option></select>
+    </div>
+    <div id="people"></div><p id="none" hidden>没有找到匹配的故事。<button id="reset" class="jump">清除筛选</button></p>
+    <p class="kicker note">讲解员是虚构人物。资料来自学校及下属单位的 63 个网页。缺少建成年份时，讲解选用相关的校史、院系沿革或活动。预读不会改变游戏进度。作品为个人创作，实际报到与通行请以学校通知为准。</p>
+    <div class="trails" id="route">
+      <div><div class="tag">04　/　九条主题路线</div><h3>把走过的路寄给自己</h3>
+        <select id="routes" aria-label="选择主题路线"></select><p id="routeinfo"></p>
+        <div id="itinerary"></div>
+        <p class="note">这里展示实机生成的明信片。进入「校园故事」里的「主题路线」，逐站交谈，就能保存带有自己足迹的图片。</p>
+        <a id="png" class="jump" download>保存示例明信片</a>
+      </div>
+      <div class="postcard"><button class="screen" data-view><img src="card-01.jpg" id="card" alt="那年迎新路线明信片" loading="lazy"></button></div>
+    </div>
+  </section>
+  <section id="snapshots" class="wrap">
+    <div class="row"><div><div class="tag">05　/　随身相机与触控</div><h2>到风雨操场，拍张开学照</h2></div><a class="btn" href="../#play/1101223382">去风雨操场</a></div>
+    <div class="last">
+      <div><button class="screen" data-full="风雨操场-4K原图.png"><img src="gym.jpg" alt="沿路驾驶后在风雨操场前院拍下的 4K 原图" loading="lazy"></button>
+      <strong>下车按 P，框住弧形屋顶和入口，按回车。</strong><p>七枚摄影章需要逐一取景。瞬移只改变位置，拍下合格照片才盖章。点击上图可查看 3840 × 2160 原图。</p></div>
+      <div><div class="phones">
+        <button class="screen" data-view><img src="touch-arrive.jpg" alt="触屏到达美术馆" loading="lazy"></button>
+        <button class="screen" data-view><img src="touch-cars.jpg" alt="触屏选车" loading="lazy"></button>
+        <button class="screen" data-view><img src="touch-tour.jpg" alt="三维漫游触屏讲解" loading="lazy"></button>
+      </div><strong>触屏上，左手走动，右手环视。</strong><p>点小地图选车，点「瞬移」确认。靠近向导后，点姓名就能交谈。以上画面用浏览器模拟触屏。</p></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><strong>河北科技大学　/　环校探索图鉴</strong>
+    <a href="../">校园首页</a><a href="../film/">科大，见一面</a><a href="https://github.com/LayProgrammer/chenzhuo/blob/main/校园故事与出处.md" rel="noopener" target="_blank">校史出处</a>
+    <a href="#start">回到顶部 ↑</a></div></footer>
+<dialog id="lightbox" aria-label="查看大图"><img id="large" alt=""><div class="cap"><span id="caption"></span><a id="original" target="_blank" rel="noopener">查看原图 ↗</a><button id="close">关闭</button></div></dialog>
+<script>
+const {kinds,paces,stories,trails}={"kinds":[{"key":"cart","mark":"C","name":"校园车","speeds":[5,8.5,12.5],"count":17},{"key":"bike","mark":"B","name":"自行车","speeds":[4.1,6.6,9.6],"count":55},{"key":"scooter","mark":"E","name":"电动车","speeds":[5,9,13.5],"count":57},{"key":"trail","mark":"M","name":"山地车","speeds":[4.6,7.7,11.8],"count":55},{"key":"rover","mark":"R","name":"观光车","speeds":[5.5,10,15],"count":15},{"key":"kick","mark":"K","name":"电动滑板车","speeds":[4.4,7.8,11.4],"count":26},{"key":"courier","mark":"D","name":"校园配送车","speeds":[4.8,7.9,11.7],"count":15}],"paces":[{"name":"原速","run":3.2,"sprint":4.6,"grip":1},{"name":"畅快","run":5.4,"sprint":8.6,"grip":1.6},{"name":"飞驰","run":7.6,"sprint":12,"grip":2.25}],"stories":[{"id":"1101223382","name":"风雨操场","category":"运动","index":0,"foot":{"x":181.1,"z":-219.86,"y":0.005},"yaw":0.579,"pitch":0.057,"guide":{"x":180.621,"z":-222.18,"y":0.005},"park":{"x":183.2,"z":-208.71},"person":"小杨","role":"场馆志愿者","headline":"一座操场，两种掌声","hello":"你站在大屋檐前，能想象这里摆满球台，或是亮起舞台灯吗？","story":"2008 年 10 月，乒超联赛在风雨操场开打，三千多名师生为两支女队加油，河北队以 3 比 2 险胜。到了 2026 年 6 月 6 日，这里又迎来了科大七十周年校庆晚会。","tip":"沿前院向左走，数数通往平台的三段台阶。回头看，弧形屋顶比入口雨棚伸得远得多。","next":6,"refs":[["2008年中国乒乓球俱乐部超级联赛在我校举行","https://news.hebust.edu.cn/zhxw/10668.htm"],["校庆专题 · 七秩逐光文艺晚会","https://70.hebust.edu.cn/xwzxzxtj/92b7686b83b547c3a02da47216d485b7.htm"]]},{"id":"north-gate-photo","name":"北门","category":"校门","index":1,"foot":{"x":148.051,"z":-485.189,"y":0.142},"yaw":0.555,"pitch":0.057,"guide":{"x":147.682,"z":-487.535,"y":0.142},"park":{"x":151,"z":-481},"person":"林晓","role":"迎新志愿者","headline":"从北门读懂新校区","hello":"欢迎来科大！从这对方塔间穿过去，前面就是侍郎房路。","story":"裕翔街新校区在 2006 年启用。你身边这道校门要年轻得多，校方 2024 年 12 月的工程报道里，北门还和宿舍、食堂一起列在在建项目里。","tip":"往南走十几步，再转身回望。两座镂空的塔顶和竖排校名会一起进入视野。","next":0,"refs":[["校庆专题 · 迎接天安门广场国旗仪式","https://70.hebust.edu.cn/xwzxzxtj/ec6589e531ad41e3b8680a4ae6f89a90.htm"],["副校长林雪峰带队深入校园施工现场检查督导在建工程项目","https://news.hebust.edu.cn/zhxw/c185423c836f4f0daf3b03cb9e6e1a1a.htm"]]},{"id":"1100759795","name":"公教楼","category":"场馆","index":2,"foot":{"x":166.9,"z":73.2,"y":0.22},"yaw":0.003,"pitch":0.088,"guide":{"x":168.574,"z":71.524,"y":0.223},"park":{"x":170.24,"z":102.54},"person":"陈墨","role":"学生记者","headline":"教室变成招聘会","hello":"有一天，进这栋楼的人，手里拿的多半是简历。","story":"2008 年 12 月 21 日，学校把面向 2009 届毕业生的供需见面会办进了公共教学楼。410 多家单位带来两千多个岗位，五千七百多名毕业生来这里找机会。","tip":"顺着南侧台阶往北走，穿过一整列立柱。到了通廊另一端，回头看柱子怎样把光切成一格一格。","next":9,"refs":[["我校举办2009届毕业生供需见面会","https://news.hebust.edu.cn/zhxw/10780.htm"]]},{"id":"470198280","name":"图书馆","category":"场馆","index":3,"foot":{"x":-174.585,"z":191.755,"y":1.47},"yaw":1.562,"pitch":-0.001,"guide":{"x":-172.89,"z":193.409,"y":1.47},"park":{"x":-225.381,"z":191.553},"person":"沈书禾","role":"读者协会成员","headline":"四所学校的书，在这里相遇","hello":"猜猜这座馆第一天迎来了多少读者？","story":"2019 年 9 月 26 日，中央这座新馆向读者开放，第一天就接待了一万六千余人次。馆史还能往前翻，原河北轻化工学院、河北机电学院等四校的图书馆共同组成了今天的科大图书馆。","tip":"从西边看过水面，再去时间广场看东立面。两侧的低楼和中央那块玻璃会显出不同的比例。","next":14,"refs":[["图书馆 · 本馆概况","https://lib.web.hebust.edu.cn/bgjj/tsggk/index.htm"],["【献礼70周年】我校举行庆祝新中国成立70周年师生书画摄影展开幕式暨新图书馆开馆典礼","https://news.hebust.edu.cn/zhxw/caa96c10e451462bbe45ce8c4a51ec05.htm"]]},{"id":"1101503357","name":"铁扬美术馆","category":"场馆","index":4,"foot":{"x":37.125,"z":-100.24,"y":0.22},"yaw":-0.685,"pitch":0.004,"guide":{"x":37.356,"z":-102.598,"y":0.22},"park":{"x":39.649,"z":-110.992},"person":"苏柠","role":"美术馆志愿者","headline":"从一张图纸到六个展厅","hello":"先在前院停一停，顺着那条玻璃连桥看过去。","story":"2012 年，建筑师俞杰来学校交流铁扬美术馆的设计方案。到 2019 年底，展览《铁扬的世界》铺开了六个展厅，展出铁扬六十多年间创作的三百五十多件作品，还有两百多件文献资料。","tip":"从前院侧移几步，让连桥和窄窗重叠。再向湖边走，浅色墙板的竖缝在斜光里最清楚。","next":5,"refs":[["韩国著名建筑设计师俞杰先生就“铁扬美术馆”设计方案来校交流","https://news.hebust.edu.cn/zhxw/11929.htm"],["校领导到铁扬美术馆参观展览","https://news.hebust.edu.cn/zhxw/f6d2ba1ffb3d41129c411d047139e306.htm"]]},{"id":"470198282","name":"牧星湖","category":"风景","index":5,"foot":{"x":-165.22,"z":40.49,"y":0.028},"yaw":0.507,"pitch":-0.066,"guide":{"x":-162.945,"z":39.831,"y":0.028},"park":{"x":-165.872,"z":75.43},"person":"江晚","role":"天文社成员","headline":"湖里为什么有星星","hello":"听到「牧星湖」，你先想到夜空，还是教室里的人？","story":"2010 年，学校请专家讨论校园景观的名字。那份建议稿里的「星」有两层意思，一层是湖中倒映的繁星，另一层是身边的同学。2011 届毕业生还在湖北岸栽下了纪念树。","tip":"切到蓝调时刻，沿岸寻找柳枝和桥的倒影。再往东看，和苑一带连接着校史馆与美术馆。","next":4,"refs":[["文化名人为校园景观建设把脉","https://news.hebust.edu.cn/zhxw/11265.htm"],["2011届毕业生在新校区种植纪念树","https://news.hebust.edu.cn/zhxw/11555.htm"],["和苑","https://news.hebust.edu.cn/xywh/0e7a1cfb1d3f488fb162c5d1a6f88684.htm"]]},{"id":"1102376934","name":"主体育场","category":"运动","index":6,"foot":{"x":533,"z":-208.89,"y":0.245},"yaw":-1.548,"pitch":0.057,"guide":{"x":531.359,"z":-210.599,"y":0.245},"park":{"x":575.718,"z":-208.16},"person":"顾驰","role":"田径队队员","headline":"看台下的两天","hello":"坐在跑道边听发令声，和坐在看台上可不一样。","story":"2008 年 10 月，校第十二届运动会在校体育场举行，比赛持续了两天。第二年 9 月，主体育场迎来 3718 名参加新生军训结业式的同学。跑道见过接力棒，也见过整齐的队列。","tip":"跑到直道中段，向西看彩色座席和挑出的顶棚。转身看看另一侧看台，有什么不同？","next":0,"refs":[["我校第12届运动会隆重举行","https://news.hebust.edu.cn/zhxw/10677.htm"],["2009级新生军训结业式在我校主体育场隆重举行","https://news.hebust.edu.cn/zhxw/11016.htm"]]},{"id":"457621087","name":"东门校名石","category":"校门","index":7,"foot":{"x":639.7,"z":174,"y":0.222},"yaw":-1.064,"pitch":0.045,"guide":{"x":639.041,"z":171.725,"y":0.222},"park":{"x":645.16,"z":187.637},"person":"石榴","role":"校园导游队员","headline":"当年的第一站","hello":"你跟十多年前的新生站到了同一个出发点。","story":"2011 年，校园导游带新生从东门口的校名石出发，途经向海、时间广场、公教楼，再走向风雨操场。那一回的校园游，景观名字背后的文化也是一堂入学课。","tip":"绕过校名石看看松林和弧形路缘。沿主轴往西，去走走当年新生的第二段路。","next":9,"refs":[["校团委举办2011级新生入学教育校园游活动","https://news.hebust.edu.cn/zhxw/11697.htm"],["向海园","https://news.hebust.edu.cn/xywh/fe02f28c1ff44a20a80eef664c7a4de4.htm"]]},{"id":"1101223381","name":"行政办公楼","category":"场馆","index":8,"foot":{"x":334.4,"z":155.7,"y":-0.075},"yaw":0.399,"pitch":0.088,"guide":{"x":336.786,"z":154.34,"y":0.129},"park":{"x":332.915,"z":148.854},"person":"佟悦","role":"校园采访员","headline":"门牌 B104","hello":"这么大一栋办公楼，我最想让你记住的是一个小门牌。","story":"2009 年 6 月 3 日，河北省第二届环境权益保护论坛就在新校区办公楼 B104 举行。把一座楼放回当时的日程表里，就能看见不同领域的人怎样在这里相遇。","tip":"向前走到雨棚外侧，从入口望向内院。再退远一点，看看凹进去的窗格和整齐的柱网。","next":24,"refs":[["河北省第二届环境权益保护论坛在我校举行","https://news.hebust.edu.cn/zhxw/10940.htm"]]},{"id":"1101617456","name":"时间广场","category":"风景","index":9,"foot":{"x":173.38,"z":146.45,"y":0.717},"yaw":-3.13,"pitch":0.03,"guide":{"x":171.69,"z":148.11,"y":0.717},"park":{"x":170.24,"z":102.54},"person":"许朝","role":"升旗队志愿者","headline":"清晨七点的广场","hello":"把时间调到清晨，跟我一起看广场。","story":"2026 年 5 月 6 日，距离七十周年校庆还有一个月。早上七点，国旗护卫队走向时间广场新落成的旗台。三年前的四月，广场东侧也曾举行过一次校友捐树仪式。","tip":"沿圆形铺装转半圈，看看图书馆、公教楼和校园主轴在视野里怎样换位。","next":3,"refs":[["七十周年校庆 · 时间广场升旗仪式","https://70.hebust.edu.cn/xwzxzxtj/d4826ea35fe147e5808ae83116c98e98.htm"],["我校举行校友捐树仪式","https://news.hebust.edu.cn/zhxw/cea5e157ab0f4d11993c6143dd6a1c81.htm"]]},{"id":"1101731593","name":"西门","category":"校门","index":10,"foot":{"x":-644.1,"z":215.36,"y":0.112},"yaw":-1.148,"pitch":0.042,"guide":{"x":-644.778,"z":212.774,"y":0.092},"park":{"x":-641.483,"z":215.27},"person":"路遥","role":"校园车志愿者","headline":"一趟送别的车","hello":"骑车过来很快，拖着行李箱走这条路就远了。","story":"2014 年 6 月，学校在毕业生集中离校的两天安排了爱心车队。电瓶车和其他车辆循环发车，把人和行李从宿舍区送到东、西门口和新火车站。","tip":"沿顶盖下的两条通道看看分流的车道，再向北找过街天桥。站上桥能看清这段道路。","next":18,"refs":[["后勤集团爱心车队护送毕业生安全离校","https://news.hebust.edu.cn/zhxw/53433.htm"]]},{"id":"1101740389","name":"西北门","category":"校门","index":11,"foot":{"x":-485.45,"z":-470.25,"y":0.154},"yaw":-0.003,"pitch":-0.034,"guide":{"x":-487.535,"z":-471.924,"y":0.154},"park":{"x":-485.217,"z":-469.657},"person":"何北","role":"校史社成员","headline":"老校门去了哪里","hello":"走到西北角，我想给你讲讲科大另一道校门的去向。","story":"1996 年，原河北机电学院等三校合并组建河北科技大学。机电学院老校门的一部分后来换了用途，成了牧星湖东岸和苑广场两面弧形墙上方的钢架。","tip":"这处侧门在模型里只留了一条小车道，门柱按地图位置示意。去牧星湖，就能换个角度想想老校门的故事。","next":5,"refs":[["河北科技大学 · 历史沿革","https://www.hebust.edu.cn/xqzl/lsyg/index.htm"],["和苑","https://news.hebust.edu.cn/xywh/0e7a1cfb1d3f488fb162c5d1a6f88684.htm"]]},{"id":"south-map","name":"南门","category":"校门","index":12,"foot":{"x":-223.42,"z":561.1,"y":0.157},"yaw":3.139,"pitch":-0.008,"guide":{"x":-225.087,"z":562.305,"y":0.157},"park":{"x":-222.95,"z":564.455},"person":"叶南","role":"生活区向导","headline":"南端的一件小事","hello":"沿莲花池路往南，寄来学校的包裹也有一段故事。","story":"在学校 2022 年 1 月的报道里，南门快递中心和几座学院楼出现在同一份走访记录中。从这些不起眼的地名，也能看到新校区逐渐长出的生活服务。","tip":"这里保留了新生导图标注的南门，门面和现实通行情况还没有核实。往北可去工程训练中心。","next":17,"refs":[["校领导带队开展校园安全检查","https://news.hebust.edu.cn/zhxw/2ae09113e49f42f887f86852e90cb395.htm"]]},{"id":"1102273181","name":"生活广场","category":"生活","index":13,"foot":{"x":-356,"z":1,"y":0.13},"yaw":-0.002,"pitch":-0.018,"guide":{"x":-354.333,"z":-0.683,"y":0.13},"park":{"x":-330.176,"z":1.916},"person":"白露","role":"读书会成员","headline":"书也会在广场旅行","hello":"如果在广场上捡到一本等你带走的书，你会选哪本？","story":"2010 年 4 月 23 日，学校把世界读书日活动搬到了生活广场。这里有图书漂流、还书和万人签名。两个月后，毕业生歌会也在同一片广场上开唱。","tip":"面向入口看玻璃门和屋顶字牌。再去两侧餐厅走一圈，会发现几条生活路线都在这里会合。","next":44,"refs":[["图书馆、校团委、学生处联合举办“世界读书日”暨河北科技大学第二届校园读书月系列活动","https://news.hebust.edu.cn/zhxw/11251.htm"],["李强校长出席“别亦难”欢送毕业生歌会","https://news.hebust.edu.cn/zhxw/11311.htm"]]},{"id":"west-garden-pavilion","name":"西园红亭","category":"风景","index":14,"foot":{"x":-190.35,"z":140.8,"y":0.171},"yaw":-0.012,"pitch":0.061,"guide":{"x":-188.7,"z":139.1,"y":0.171},"park":{"x":-226.89,"z":144.81},"person":"夏青","role":"园林写生社员","headline":"一座亭，可以取几个名字","hello":"画亭子时，我习惯先想一个名字。你会怎么叫它？","story":"2010 年的景观命名讨论里，仅假山顶的一座亭就有「云衢」「龙輈」「云旗」三个备选名。校方后来介绍「云衢亭」时还提到了王勃笔下的雨后晴空。","tip":"眼前这座按外观暂称西园红亭，尚未核实它与命名资料的对应关系。退到树影外，把红顶画进水边的留白里。","next":19,"refs":[["文化名人为校园景观建设把脉","https://news.hebust.edu.cn/zhxw/11265.htm"],["云衢亭","https://news.hebust.edu.cn/xywh/838fb60939cb4f70ba72358086476e1c.htm"]]},{"id":"library-pond-shelter","name":"临水方亭","category":"风景","index":15,"foot":{"x":-172.01,"z":276.01,"y":0.028},"yaw":0.392,"pitch":0.088,"guide":{"x":-169.634,"z":274.633,"y":0.104},"park":{"x":-170.976,"z":314.121},"person":"方然","role":"古典文学社员","headline":"一座亭与一座岛","hello":"坐在水边，很容易把目光从亭子移到对岸。","story":"校方在 2025 年解释过「放梦亭」和「结网岛」的呼应。放梦是放飞梦想，结网取意于先动手织网。早在 2010 年，两处名字就已出现在景观命名建议中。","tip":"眼前的临水方亭按形状暂名，不把它认作放梦亭。绕到白桥一端，用两根亭柱给湖面取个框。","next":3,"refs":[["放梦亭","https://news.hebust.edu.cn/xywh/1e2bd21f54814abd8fdef37175ac3c48.htm"],["结网岛","https://news.hebust.edu.cn/xywh/f016818c19bb41cabde1d8b6c37f01be.htm"],["文化名人为校园景观建设把脉","https://news.hebust.edu.cn/zhxw/11265.htm"]]},{"id":"1101609015","name":"西南篮球场","category":"运动","index":16,"foot":{"x":-297,"z":369,"y":0.244},"yaw":-0.002,"pitch":-0.03,"guide":{"x":-295.334,"z":367.316,"y":0.244},"park":{"x":-297.417,"z":384.066},"person":"邵远","role":"篮球队后卫","headline":"毕业后，再约一场","hello":"校友返校，球场也是个碰头的好地方。","story":"2026 年校庆前，学校办了十五天的「学院杯」篮球联赛。5 月 21 日是决赛，24 日又办了校友篮球友谊赛。报道里讲的是全校赛事，具体在哪片球场进行并没有写明。","tip":"北面的小环道、南面成组的球场，适合找一个稍高的角度一起看。附近还有第三餐厅。","next":23,"refs":[["【校庆看点】我校举办2026年“学院杯”篮球联赛暨校友篮球友谊赛","https://news.hebust.edu.cn/zhxw/dfe8e23d60a04100816959ec2796b4cb.htm"]]},{"id":"engineering-training","name":"工训中心","category":"场馆","index":17,"foot":{"x":-230.05,"z":487.55,"y":0.109},"yaw":-0.698,"pitch":0.022,"guide":{"x":-232.968,"z":486.669,"y":0.221},"park":{"x":-229.661,"z":489.909},"person":"宋榆","role":"金工实习助教","headline":"从车间带出来的作业","hello":"有人交一张试卷，我们把作业搬到广场上。","story":"2009 年，工程训练中心入选河北省实验教学示范中心。第二年 11 月，中心和校团委、机械学院一起，把第二届金工实习优秀作品展办到了生活区广场。","tip":"顺着两边的长楼走，远处有一片跨度很大的蓝色屋顶。去生活广场，还能想象作品当年展出的地方。","next":13,"refs":[["我校工程训练中心入选省级实验教学示范中心","https://news.hebust.edu.cn/zhxw/11019.htm"],["我校举行第二届金工实习优秀作品展","https://news.hebust.edu.cn/zhxw/11446.htm"]]},{"id":"west-overpass","name":"西门天桥","category":"校门","index":18,"foot":{"x":-690.47,"z":154.88,"y":6.624},"yaw":1.549,"pitch":-0.045,"guide":{"x":-688.767,"z":155.893,"y":6.624},"park":{"x":-677.38,"z":201.88},"person":"向行","role":"骑行社领队","headline":"站高一点看迎新","hello":"站在桥面上往南看，校门外和校门里连成了一条路。","story":"2020 年 8 月底，学校两万多名学生分两天陆续返校，东、西门口一早就布置好了接待点。这个故事说的是桥旁的校门，天桥本身的落成年份还没有查到。","tip":"沿南侧楼梯下到桥下，再抬头看同一段桥面。地图上看着重合的两个点，其实相差一层多的高度。","next":10,"refs":[["开学啦！我校学生顺利返校报到","https://news.hebust.edu.cn/zhxw/59a551ce49654e378bde38e0b95120cd.htm"]]},{"id":"1100759789","name":"西园水景","category":"风景","index":19,"foot":{"x":-191.335,"z":229.43,"y":0.028},"yaw":0.893,"pitch":-0.042,"guide":{"x":-188.979,"z":229.678,"y":0.028},"park":{"x":-224.087,"z":231.618},"person":"齐玥","role":"健步走领队","headline":"一条春天的终点线","hello":"从机械楼出发，慢慢走到图书馆西边，你会经过哪些地方？","story":"2026 年 3 月 26 日，机械学院组织了一场迎校庆健步走。队伍从机械楼东门出发，走过公教楼、达活泉路和铁扬美术馆，绕牧星湖一圈，终点就在图书馆西侧。","tip":"沿这片狭长水道走一段，你会发现两端水面更宽。挑个靠近白桥的角度看亭子吧。","next":15,"refs":[["机械学院开展“阔步七秩芳华 逐梦健康同行”健步走活动","https://news.hebust.edu.cn/yxdt/aac35d385f68490dbfcd49290406f8ce.htm"]]},{"id":"1101508193","name":"西北操场","category":"运动","index":20,"foot":{"x":-598,"z":-217.2,"y":0.22},"yaw":-0.247,"pitch":-0.036,"guide":{"x":-596.937,"z":-219.325,"y":0.22},"park":{"x":-576.076,"z":-185.499},"person":"赵阳","role":"跑团成员","headline":"跑道旁的小插曲","hello":"这儿有个上过学校新闻的小故事，主角是一个钱包。","story":"2010 年 9 月 24 日上午，三位同学在西北操场捡到钱包，交给保卫处，最后物归原主。校园新闻给一件平常的小事留了日期，也让这片跑道多了一段记忆。","tip":"朝跑道里侧走几步，看看红色弯道和绿色场芯。再去西南操场对照一下颜色。","next":45,"refs":[["材料学子拾金不昧 路捡钱包送还失主","https://news.hebust.edu.cn/zhxw/11389.htm"]]},{"id":"1101505841","name":"轮滑场","category":"运动","index":21,"foot":{"x":-408.188,"z":109.166,"y":0.112},"yaw":-1.056,"pitch":-0.043,"guide":{"x":-410.473,"z":109.793,"y":-0.075},"park":{"x":-405.588,"z":109.166},"person":"陆风","role":"轮滑社队员","headline":"从首届到第五届","hello":"想象脚下是轮滑鞋，绕桩时你会怎么选路线？","story":"2010 年 11 月，首届「飓风杯」在主教学楼前和轮滑场地举行。到了 2014 年 5 月，第五届比赛已经在新区轮滑场设置了男女团体计时赛、个人计时赛等五个项目。","tip":"站在围栏外，沿着蓝色场地绕一小圈，再从餐厅一侧回看。","next":44,"refs":[["我校举办首届轮滑大赛","https://news.hebust.edu.cn/zhxw/11438.htm"],["我校第五届“飓风杯”轮滑比赛圆满结束","https://news.hebust.edu.cn/zhxw/52822.htm"]]},{"id":"1101492128","name":"南公教楼","category":"场馆","index":22,"foot":{"x":-15.5,"z":413.3,"y":0.108},"yaw":3.073,"pitch":0.08,"guide":{"x":-17.101,"z":415.084,"y":0.099},"park":{"x":-15.5,"z":417.5},"person":"杜欣","role":"就业服务志愿者","headline":"两栋楼之间的第一份工作","hello":"南公教楼和材料楼之间，还有一个特别的求职地点。","story":"2014 年 4 月，材料学院把毕业生供需见面会搬到了两楼之间的广场。四十多家单位来到校园，原本的课间空地成了毕业生和用人单位见面的地方。","tip":"顺着教学楼一侧绕到南边，看看从这栋楼到材料学院需要走多远。","next":35,"refs":[["材料学院举办2014届毕业生就业供需见面会","https://news.hebust.edu.cn/zhxw/50503.htm"]]},{"id":"1101031008","name":"第三餐厅","category":"生活","index":23,"foot":{"x":-436.6,"z":365.55,"y":0.111},"yaw":0.762,"pitch":0.049,"guide":{"x":-436.648,"z":363.182,"y":0.079},"park":{"x":-436.6,"z":368.15},"person":"陶米","role":"食堂探访员","headline":"餐厅里的倒计时","hello":"那晚的餐厅一直在等一个倒计时。","story":"2008 年 9 月 25 日晚上，新区学生自发来到第三餐厅二楼，围在电视前看神舟七号发射直播。倒计时归零，餐厅里响起一片掌声。","tip":"绕到建筑转角，找找连续的采光窗带。模型里的楼面参考了候选照片，局部样子还有待核实。","next":45,"refs":[["我校学生自发组织观看“神七”发射","https://news.hebust.edu.cn/zhxw/10649.htm"]]},{"id":"1102271798","name":"环境学院","category":"学院","index":24,"foot":{"x":503.578,"z":276.272,"y":0.077},"yaw":1.063,"pitch":0.052,"guide":{"x":505.858,"z":276.915,"y":0.077},"park":{"x":511.648,"z":277.218},"person":"郝清","role":"环保社成员","headline":"环境课怎样走进校园","hello":"你想从哪一门课开始了解环境工程？","story":"2009 年，学校的环境工程专业教学团队入选河北省高校教学团队。那年校园里也在建设中水处理站，规划把处理后的水用于学生公寓冲洗等用途。两个故事正好能放在一起听。","tip":"留意这几栋楼围出的内院，再往南看相邻的化工学院。沿路可以比较两组楼的窗带。","next":36,"refs":[["我校环境工程专业教学团队喜获佳绩","https://news.hebust.edu.cn/zhxw/11003.htm"],["新校区中水处理站已开工建设","https://news.hebust.edu.cn/zhxw/10949.htm"]]},{"id":"1101610992","name":"信息学院","category":"学院","index":25,"foot":{"x":360,"z":426,"y":0.111},"yaw":0.449,"pitch":0.054,"guide":{"x":362.125,"z":426.381,"y":0.111},"park":{"x":362.75,"z":422.75},"person":"周序","role":"程序设计社成员","headline":"先有专业，后有学院","hello":"第一批计算机应用专业学生入学时，信息学院还没用这个名字。","story":"按学院沿革，1984 年应用电子专业开始招收本科生，第二年计算机应用专业也迎来了第一届。1986 年河北机电学院设立电子系，1999 年 12 月信息科学与工程学院成立。","tip":"沿铁狮子路看过去，试试找那条在两侧楼体之间架起来的连廊。","next":32,"refs":[["信息科学与工程学院 · 学院简介","https://xxxy.web.hebust.edu.cn/xygk/xyjj/index.htm"]]},{"id":"1101744436","name":"艺术学院","category":"学院","index":26,"foot":{"x":-18.247,"z":-227.7,"y":0.111},"yaw":-0.504,"pitch":0.028,"guide":{"x":-17.596,"z":-229.978,"y":0.007},"park":{"x":-20.847,"z":-227.7},"person":"孟彩","role":"视觉设计学生","headline":"艺术和纺织曾经在一起","hello":"你看我手里的速写本，想不到它和一块布也能讲出同一段校史吧？","story":"艺术学院的沿革里，纺织、服装和设计曾在同一个学院。2001 年，艺术学院独立建院。往校园南边走，还能在纺织服装学院的院史里读到这段交集。","tip":"看看院落里各段楼体的长短，再沿热河泉路走向美术馆，把教室和展厅串在一起。","next":4,"refs":[["艺术学院 · 历史沿革","https://yishuxy.web.hebust.edu.cn/xygk/lsyg/index.htm"],["纺织服装学院 · 历史沿革","https://fangzhixy.web.hebust.edu.cn/xygk/lsyg/index.htm"]]},{"id":"1101034630","name":"第二餐厅","category":"生活","index":27,"foot":{"x":-476.445,"z":-27.093,"y":0.088},"yaw":-1.708,"pitch":0.069,"guide":{"x":-477.778,"z":-25.343,"y":0.207},"park":{"x":-472.903,"z":-24.095},"person":"林饺","role":"生活委员","headline":"三楼，一起包饺子","hello":"在二餐，你会想和全班一起做哪道菜？","story":"2020 年 11 月的学校报道记下了二餐三楼的一幕。饮食中心把场地和服务提供给学院、学生会，同学们围在一起包饺子。平常打饭的地方，也能装下一次集体活动。","tip":"顺着南北方向的长屋面往前看，路对面就是生活区。下一站去广场听一首毕业季的歌。","next":13,"refs":[["总务处积极调研走访为师生解决实际问题","https://news.hebust.edu.cn/zhxw/f04f6d825f734a489300f60bd678d0e3.htm"]]},{"id":"1101034631","name":"第一餐厅 B 座","category":"生活","index":28,"foot":{"x":-367.619,"z":-69.793,"y":0.13},"yaw":-0.884,"pitch":-0.005,"guide":{"x":-367.86,"z":-72.15,"y":0.13},"park":{"x":-383.149,"z":-66.744},"person":"麦冬","role":"餐饮体验员","headline":"一餐的开放日","hello":"有一次，来餐厅参观的人比你想的还要专业。","story":"2012 年 8 月，石家庄市学校食堂现场观摩会在科大举行。会议结束后，与会人员走进第一餐厅现场参观。报道只写了第一餐厅，没有指明 A 座还是 B 座。","tip":"抬头找北翼分开的两块屋面，再去另一侧看 A 座。两处都有关于食物的故事。","next":44,"refs":[["石家庄市2012年度秋季学校食堂安全监管工作会议在我校召开","https://news.hebust.edu.cn/zhxw/11885.htm"]]},{"id":"1101746091","name":"经管楼","category":"学院","index":29,"foot":{"x":98.452,"z":-399.011,"y":0.084},"yaw":1.266,"pitch":0.088,"guide":{"x":99.703,"z":-401.03,"y":0.084},"park":{"x":97.624,"z":-379.978},"person":"唐策","role":"经管学生会成员","headline":"三处校园，一所学院","hello":"想看懂经管楼的来历，可以先在纸上画三个点。","story":"1999 年 9 月，西校区管理学系、中校区生物科学与工程系的管理工程教研室、东校区经济系整合，组建经济管理学院。今天的一块院牌，背后连着三处校园。","tip":"从楼前往东走，观察这组房子和侍郎房路的关系。继续向北就能看见北门双塔。","next":1,"refs":[["经济管理学院 · 历史沿革","https://jg.hebust.edu.cn/xygk/lsyg/index.htm"]]},{"id":"1101610990","name":"纺织服装学院","category":"学院","index":30,"foot":{"x":75.2,"z":495.58,"y":0.112},"yaw":0.837,"pitch":0.031,"guide":{"x":75.329,"z":493.215,"y":0.074},"park":{"x":75.2,"z":498.18},"person":"洛织","role":"服装设计学生","headline":"一根线牵出两个学院","hello":"我和北边艺术学院的同学，常常能在院史里找到彼此。","story":"1998 年 4 月，学校获批成立纺织服装与艺术系。第二年改为学院，2001 年艺术系分出独立建院，纺织服装学院也有了今天的名字。","tip":"先看看这栋楼在南区院落中的位置，再去北区拜访艺术学院，说不定比你想的远。","next":26,"refs":[["纺织服装学院 · 历史沿革","https://fangzhixy.web.hebust.edu.cn/xygk/lsyg/index.htm"]]},{"id":"1101501456","name":"学生公寓 4B（候选）","category":"生活","index":31,"foot":{"x":-309.27,"z":-152.661,"y":-0.075},"yaw":2.026,"pitch":0.011,"guide":{"x":-308.496,"z":-150.422,"y":-0.075},"park":{"x":-332.4,"z":-127.32},"person":"乔安","role":"宿舍楼层长","headline":"宿舍楼里办大事","hello":"以前要办学生事务，有时下楼就能到。","story":"2010 年 12 月 30 日，学校的大学生事务服务中心在学生公寓七号楼揭牌。这是整个公寓区的往事。眼前按 4B 定位的模型，所用立面照片还没有核实楼号。","tip":"先找公寓旁的乒乓球桌，再沿成排的灰色楼面走到生活广场。","next":13,"refs":[["我校大学生事务服务中心揭牌","https://news.hebust.edu.cn/zhxw/11489.htm"]]},{"id":"1101610991","name":"电气学院","category":"学院","index":32,"foot":{"x":181,"z":349,"y":0.084},"yaw":1.571,"pitch":0.058,"guide":{"x":182.68,"z":350.67,"y":0.084},"park":{"x":199.92,"z":350.952},"person":"许航","role":"自动化专业学生","headline":"第一次带研究生","hello":"从本科课堂走到独立培养研究生，这里走过了二十多年。","story":"电气工程学院 1977 年起招收本科生。1988 年，学院开始与燕山大学、华中科技大学联合培养研究生。到 2004 年，学院开始独立招收硕士研究生。","tip":"往楼群东侧走，找找路上方的连廊。穿过这片区域，下一站可以去信息学院。","next":25,"refs":[["电气工程学院 · 学院简介","https://dqxy.web.hebust.edu.cn/xygk/xyjj/index.htm"]]},{"id":"1101610994","name":"实验中心","category":"场馆","index":33,"foot":{"x":426,"z":414,"y":0.077},"yaw":-2.22,"pitch":0.06,"guide":{"x":425.503,"z":416.323,"y":0.077},"park":{"x":412.75,"z":422.083},"person":"严冬","role":"实验课助教","headline":"给大型设备搬家","hello":"一间实验室要搬家，先搬仪器，还是先画管线图？","story":"一篇退休教师的回忆记下，1984 年老校的化工原理实验楼落成，老师们用暑假搬迁、改造和调试大型装置，赶上九月开课。这段故事发生在早年的校园，眼前是新校区的实验中心。","tip":"从院区外缘看多段屋顶的高低变化，想想大型装置进楼时要从哪里通过。","next":17,"refs":[["【我和科大的故事】我与化工原理的不解之缘","https://news.hebust.edu.cn/zhxw/5553584e7bd743458ed51124d1f27018.htm"]]},{"id":"1102271796","name":"机械学院","category":"学院","index":34,"foot":{"x":117.477,"z":548.469,"y":0.109},"yaw":-0.105,"pitch":0.088,"guide":{"x":115.69,"z":547.45,"y":0.109},"park":{"x":119.056,"z":544.278},"person":"任川","role":"机械创新队员","headline":"从第一届本科生说起","hello":"如果把机械学院的故事画成一张零件图，最早的一条尺寸线该落在哪年？","story":"机械工程学院从 1971 年开始招收本科生，后来成为学校首批硕士学位授权单位之一。今天学院的研究还包括先进制造和机器人，方向越来越多。","tip":"沿南侧看这排窗格，再去工程训练中心。那里的学生曾经把金工作品带到广场上展览。","next":17,"refs":[["机械工程学院 · 学院简介","https://jxxy.web.hebust.edu.cn/xygk/xyjj/index.htm"],["我校举行第二届金工实习优秀作品展","https://news.hebust.edu.cn/zhxw/11446.htm"]]},{"id":"1102271797","name":"材料学院","category":"学院","index":35,"foot":{"x":46,"z":552,"y":0.008},"yaw":-0.405,"pitch":0.094,"guide":{"x":43.866,"z":550.956,"y":0.008},"park":{"x":48.778,"z":544.889},"person":"金澜","role":"材料专业学生","headline":"三个入学年份","hello":"记住三个年份，就抓住了材料学科培养学生的几次变化。","story":"学院资料记载，1977 年开始招收本科生，2002 年开始招收硕士研究生，2025 年又迎来了博士研究生。三次入学的背后，如今学院的专业里还有金属材料工程、新能源材料与器件等。","tip":"往北能找到南公教楼。两组楼之间的空地，曾是同学们找第一份工作的地方。","next":22,"refs":[["材料学院 · 学院简介","https://clxy.web.hebust.edu.cn/xygk/xyjj/index.htm"],["材料学院举办2014届毕业生就业供需见面会","https://news.hebust.edu.cn/zhxw/50503.htm"]]},{"id":"1102271799","name":"化工学院","category":"学院","index":36,"foot":{"x":494.943,"z":328.842,"y":0.036},"yaw":1.298,"pitch":0.033,"guide":{"x":497.01,"z":329.999,"y":0.036},"park":{"x":512.171,"z":328.821},"person":"贺苒","role":"制药工程学生","headline":"半个多世纪的专业","hello":"有些专业的年纪，比眼前的新校区大得多。","story":"化学与制药工程学院把自己的历史追溯到 1965 年。到 2009 年，学校的国家级化工制药实验教学示范中心已经接待兄弟院校前来参观学习。","tip":"对照北侧环境学院，看看两片院落怎么打开。再往西南走，可以继续听实验课的故事。","next":33,"refs":[["化学与制药工程学院 · 学院简介","https://hgxy.web.hebust.edu.cn/xygk/xyjj/index.htm"],["北方民族大学考察我校国家级化工制药实验教学中心","https://news.hebust.edu.cn/zhxw/10978.htm"]]},{"id":"1101744439","name":"外国语学院","category":"学院","index":37,"foot":{"x":63.532,"z":-360.06,"y":0.111},"yaw":2.386,"pitch":0.061,"guide":{"x":63.468,"z":-357.692,"y":0.111},"park":{"x":66.132,"z":-360.06},"person":"程言","role":"外语角主持人","headline":"一门外语，到四条路","hello":"你会用哪种语言说第一句「欢迎来到科大」？","story":"1998 年，学校开设本科英语专业，2001 年外国语学院建院。随后，法语、汉语国际教育、翻译专业分别在 2003 年、2007 年和 2014 年开设。","tip":"往西北看阶梯楼。那里的讲台，曾经让十几个学院的同学用英语同场演讲。","next":47,"refs":[["外国语学院 · 学院简介","https://wgyxy.web.hebust.edu.cn/xygk/xyjj/index.htm"]]},{"id":"1101744440","name":"文法学院","category":"学院","index":38,"foot":{"x":69,"z":-302,"y":0.073},"yaw":1.751,"pitch":0.088,"guide":{"x":70.354,"z":-300.056,"y":0.073},"park":{"x":65.148,"z":-302.16},"person":"杨柳","role":"辩论队队员","headline":"从文法楼到辩论席","hello":"如果抽到反方，你想和哪个学院交手？","story":"文法学院从原人文社会科学部发展而来，1999 年 12 月成立。到了 2008 年校辩论赛第四轮，文法对阵经管，信息对阵化工，两场比赛都在讲堂群举行。","tip":"先看看文法楼和外语楼的间距。想换个视角，可以到讲堂群听当年的赛题。","next":42,"refs":[["文法学院 · 学院简介","https://wenfaxy.web.hebust.edu.cn/xygk/xyjj/index.htm"],["计卫舸书记出席我校2008年大学生辩论赛","https://news.hebust.edu.cn/zhxw/10744.htm"]]},{"id":"1101744441","name":"澳联大信息工程学院","category":"学院","index":39,"foot":{"x":99.159,"z":-201.346,"y":0.144},"yaw":-0.25,"pitch":0.043,"guide":{"x":97.126,"z":-202.561,"y":0.182},"park":{"x":99.643,"z":-197.371},"person":"顾南星","role":"国际交流志愿者","headline":"一块院牌上的两个国家","hello":"院名里的「澳联大」究竟指哪所学校？","story":"2019 年 5 月 21 日，教育部批准河北科技大学与澳大利亚联邦大学合作设立澳联大信息工程学院。当年 9 月，学院就开始在裕翔街校区开展信息工程类本科教育。","tip":"这处在北区，和南区的信息科学与工程学院分属不同位置。试着在地图上找到两块院牌。","next":25,"refs":[["澳联大信息工程学院 · 学院简介","https://aldxy.web.hebust.edu.cn/xygk/xyjj/index.htm"]]},{"id":"1101746090","name":"研究生学院","category":"学院","index":40,"foot":{"x":68,"z":-434,"y":0.084},"yaw":-0.045,"pitch":0.031,"guide":{"x":69.592,"z":-435.754,"y":0.084},"park":{"x":66.46,"z":-379.36},"person":"夏知","role":"研究生会成员","headline":"先有研究生，再有学院","hello":"第一批读研的学长学姐，入学时还没有研究生学院。","story":"校方把研究生教育的起点记在 1985 年。1998 年，学校获批为硕士学位授予单位，研究生部也在这一年成立。2004 年，研究生学院在此基础上成立。","tip":"在北区院楼之间转一转，向东找侍郎房路。沿着那条路往北，就能回到游戏出发的校门。","next":29,"refs":[["研究生院 · 研究生学院简介","https://yjsxy.web.hebust.edu.cn/bmgk/xyjj/index.htm"]]},{"id":"1101631155","name":"南图书馆","category":"场馆","index":41,"foot":{"x":289.202,"z":252.735,"y":0.037},"yaw":1.789,"pitch":0.054,"guide":{"x":290.481,"z":254.728,"y":0.037},"park":{"x":308.903,"z":250.38},"person":"季白","role":"馆刊编辑","headline":"看地图，别认错馆","hello":"你在地图上找到了两处叫图书馆的地方吧？","story":"这里沿用地图上的「南图书馆」名称。校方确认在 2019 年开放的是时间广场西侧的中央新馆。图书馆服务后来又走出校园，2020 年 3 月开通了用学校账号在校外访问已购数据库的方式。","tip":"眼前这栋楼的使用沿革仍待核实。去中央馆对照一下两处的体量，看看哪一处更容易被当作校园地标。","next":3,"refs":[["图书馆 · 本馆概况","https://lib.web.hebust.edu.cn/bgjj/tsggk/index.htm"]]},{"id":"1101631157","name":"讲堂群","category":"场馆","index":42,"foot":{"x":426.804,"z":316.185,"y":0.11},"yaw":-0.91,"pitch":0.014,"guide":{"x":424.43,"z":316.518,"y":0.003},"park":{"x":429,"z":313},"person":"章回","role":"辩论赛主持人","headline":"讲堂里的两场交锋","hello":"欢迎入席！在讲堂里，决定一场比赛的也可以是口才。","story":"2008 年 11 月 28 日晚上，第十三届大学生辩论赛第四轮在新校区讲堂群举行。首场辩制度约束和自我约束孰重，文法学院胜出。第二场辩节约与消费，化工学院胜出。","tip":"沿外墙看看每个凸出的厅体。往同翔园走几步再回望，几段屋顶的轮廓会更容易分辨。","next":43,"refs":[["计卫舸书记出席我校2008年大学生辩论赛","https://news.hebust.edu.cn/zhxw/10744.htm"]]},{"id":"1101631156","name":"同翔园","category":"生活","index":43,"foot":{"x":360.924,"z":312.904,"y":0.112},"yaw":0.019,"pitch":0.055,"guide":{"x":363.007,"z":312.774,"y":0.112},"park":{"x":357.663,"z":310.53},"person":"郑桐","role":"教工餐厅向导","headline":"讲堂旁边的一餐","hello":"讲堂散场，附近还有一个适合碰头的地方。","story":"在校方 2016 年 10 月的一份走访记录里，学术报告厅、同翔园教工餐厅、讲堂群和电气学院被一一列出。这条记录也留下了当时同翔园作为教工餐厅的用途。","tip":"转向北侧看看同翔园和讲堂群的间距。两处相隔不远，轮廓却各有特点。","next":32,"refs":[["省教育厅检查组专项检查我校师德师风建设情况","https://news.hebust.edu.cn/zhxw/76367.htm"]]},{"id":"1101034632","name":"第一餐厅 A 座","category":"生活","index":44,"foot":{"x":-366.58,"z":20.05,"y":0.026},"yaw":-2.116,"pitch":0.006,"guide":{"x":-368.882,"z":19.493,"y":0.026},"park":{"x":-381.746,"z":17.908},"person":"禾苗","role":"劳动实践小组成员","headline":"从实验田到餐盘","hello":"萝卜丸子和大锅菜，哪一道最像秋天？","story":"2026 年 11 月 15 日，第一餐厅 A 座三楼开了一个特别的档口。食材来自学生社区劳动实验田，白菜、萝卜变成三百多份饭菜，免费请同学们品尝。","tip":"沿着餐厅向北走，找找第一餐厅 B 座。想转一圈再回来，旁边还有轮滑场。","next":28,"refs":[["我校劳动实验田再获丰收","https://news.hebust.edu.cn/zhxw/08fde971718c414680886a3a718ff1f9.htm"]]},{"id":"1101494805","name":"西南操场","category":"运动","index":45,"foot":{"x":-396.808,"z":570.416,"y":0.112},"yaw":-0.013,"pitch":-0.038,"guide":{"x":-395.166,"z":568.215,"y":0.14},"park":{"x":-397.215,"z":572.835},"person":"蓝天","role":"心理协会志愿者","headline":"蓝跑道上的嘉年华","hello":"在跑道上办一场心理嘉年华会是什么样？","story":"学校在 2023 年末的新年贺词里，记录了西南运动场交付使用。2025 年 5 月 22 日，千余名师生来到西南操场，参加一场以心理健康为主题的嘉年华。","tip":"走到弯道上，沿蓝色跑道望向草坪，再和西北操场的红色跑道做个对照。","next":16,"refs":[["【新年贺词】风劲帆满图新志 砥砺奋进正当时","https://news.hebust.edu.cn/zhxw/59bb9a3ebce54847b1f8b4d908b4ca62.htm"],["我校举办“心花怒放 悦享成长”心理嘉年华活动","https://news.hebust.edu.cn/zhxw/8f1158db514140da84843c12bf84e457.htm"]]},{"id":"1101746089","name":"传感技术研究所","category":"场馆","index":46,"foot":{"x":-45,"z":-424,"y":0.007},"yaw":1.258,"pitch":0.079,"guide":{"x":-42.81,"z":-423.079,"y":0.007},"park":{"x":-53.167,"z":-413.667},"person":"贺弦","role":"测控专业学生","headline":"怎样看见流动的水","hello":"一根管道里，水和气泡一起走，怎么把它们分开测量？","story":"2026 年 5 月底，科大在石家庄承办第三届全国多相流测试青年论坛。来自各地的一百四十余位同行讨论流场测试、先进传感等问题。这里借学校的学术活动认识测量方向，研究所的建楼年份还待核实。","tip":"从北区研究楼沿路走到阶梯楼，两处相距很近。抬头看看门前的视野怎样变宽。","next":47,"refs":[["我校承办第三届全国多相流测试青年论坛","https://news.hebust.edu.cn/zhxw/6e8752dd4d8d4da6a93a3b3e8bbefc13.htm"]]},{"id":"1101740391","name":"阶梯楼","category":"场馆","index":47,"foot":{"x":-49.362,"z":-375.626,"y":0.106},"yaw":1.135,"pitch":0.047,"guide":{"x":-47.033,"z":-374.581,"y":0.097},"park":{"x":-51.25,"z":-373},"person":"欧阳晴","role":"英语演讲队员","headline":"五十五次走上讲台","hello":"假如台下坐满人，你想用哪句话开场？","story":"2012 年 9 月 13 日，学校在新区阶梯楼举办英语演讲比赛，同时选拔省高校「世纪之星」大赛选手。来自十五个学院的五十五名选手轮流上台。","tip":"从大境门路一侧回看楼面，再到外国语学院去，听听科大开设不同语言专业的时间。","next":37,"refs":[["我校举办河北省高校第十三届“世纪之星”英语演讲大赛校内选拔赛","https://news.hebust.edu.cn/zhxw/11920.htm"]]}],"trails":[{"name":"那年迎新","about":"沿 2011 年新生校园游选取四站，从东门走到风雨操场。","order":[7,9,2,0]},{"name":"门里门外","about":"穿过新老校门，再上天桥，听听迎新与送别的故事。","order":[1,11,10,18,12]},{"name":"湖光书影","about":"去美术馆看连桥，沿水岸找两座亭，再翻开馆史。","order":[4,5,14,3,19,15]},{"name":"追风少年","about":"跑过三色跑道，听轮滑场上的哨声和毕业前的约球。","order":[6,20,21,45,16]},{"name":"今天吃什么","about":"从宿舍到广场，去餐厅找一顿有故事的饭。","order":[31,13,44,28,27,23,43]},{"name":"讲台与远方","about":"从外语课堂到辩论赛，最后在南公教楼聊第一份工作。","order":[37,47,38,42,41,22]},{"name":"工程师的第一课","about":"从车间走到实验室，听各个工科专业是怎样起步的。","order":[17,34,35,33,36,24]},{"name":"看不见的信号","about":"跟着电流、数据和传感器，认识几代科大学生的研究。","order":[25,39,32,46,40]},{"name":"院系的来路","about":"从一个门牌出发，找出艺术与纺织之间的联系。","order":[8,29,30,26]}]};
+const get=id=>document.getElementById(id);
+const pad=n=>String(n+1).padStart(2,'0');
+const game='../#play/',tour='../#tour/';
+const plain=t=>t.toLowerCase().replace(/[\s·（）()]/g,'');
+const set=(id,t)=>{get(id).textContent=t;};
+const labels={
+ cart:'蓝白车顶，侧面敞开。坐上前排，顺着北门的侍郎房路去风雨操场。',
+ bike:'带前筐的通勤车。适合从公教楼骑到时间广场，边走边看。',
+ scooter:'薄荷绿车身，圆灯和后备箱。起步轻快，能在院楼间灵活穿行。',
+ trail:'红色车架，俯身踩踏。转向时看一看重心怎样随车身移动。',
+ rover:'敞篷双排座。七种车里最快的一辆，沿主路到主体育场兜一圈。',
+ kick:'站着骑的蓝色滑板车。停稳时，一只脚会落到地面。',
+ courier:'红色车顶，车斗里装着包裹。从车后绕一圈，再坐进驾驶室。'
+};
+function choice(parent,title,fn){
+ const b=document.createElement('button');b.textContent=title;b.onclick=fn;get(parent).append(b);return b;
+}
+function select(id,index){
+ [...get(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+}
+let activeCar=4,pace=1;
+kinds.forEach(({key,name},i)=>{
+ const b=choice('cars',name,()=>{activeCar=i;refreshCar();});
+ const img=new Image();img.alt='';img.src='model-'+key+'.png';b.prepend(img);
+});
+paces.forEach(({name},i)=>{
+ const b=choice('profile',name,()=>{pace=i;refreshCar();});
+ b.append(document.createElement('b'));
+});
+function refreshCar(){
+ const c=kinds[activeCar],opt=paces[pace];
+ get('drive').src='drive-'+c.key+'.jpg';get('drive').alt=c.name+' · 实机驾驶';
+ set('carname',c.name);set('facts',labels[c.key]);set('count','地图标识 '+c.mark+'　/　全校 '+c.count+' 辆');
+ set('driveNow','到'+c.name+'旁');get('driveNow').href=game+'ride/'+c.key;
+ [...get('profile').querySelectorAll('b')].forEach((b,i)=>b.textContent=c.speeds[i].toFixed(1));
+ get('pacer').innerHTML='<strong>'+opt.name+'档</strong>　跑步 '+opt.run+' m/s　冲刺 '+opt.sprint+' m/s';
+ select('cars',activeCar);select('profile',pace);
+}
+refreshCar();
+let active=0,shown=[];
+const goTo=id=>get(id).scrollIntoView({block:'start'});
+function showPerson(i,move=false){
+ const s=stories[i];if(!s)return;
+ active=i;
+ get('witness').src='story-'+pad(i)+'.jpg';
+ get('witness').alt=s.name+' · '+s.person+'讲解';
+ set('by',s.person+'　·　'+s.role);
+ set('place',pad(i)+' / 48　'+s.name);set('headline',s.headline);set('tale',s.story);set('sideline',s.tip);
+ get('personpic').src='host-'+pad(i)+'.jpg';
+ get('detail').open=false;get('refs').replaceChildren();
+ for(const [title,url] of s.refs){
+  const a=document.createElement('a');a.textContent=title+' ↗';a.target='_blank';a.rel='noopener noreferrer';a.href=url;get('refs').append(a);
+ }
+ get('playHere').href=game+s.id;get('tourHere').href=tour+s.id;
+ for(const b of document.querySelectorAll('[data-index]'))b.setAttribute('aria-pressed',String(+b.dataset.index===i));
+ if(move)goTo('selected');
+}
+for(const c of [...new Set(stories.map(s=>s.category))])get('category').add(new Option(c,c));
+for(const s of stories){
+ const b=choice('people','',()=>showPerson(s.index,true));
+ const img=new Image();img.loading='lazy';img.src='host-'+pad(s.index)+'.jpg';img.alt='';
+ const span=document.createElement('span'),strong=document.createElement('strong'),small=document.createElement('small');
+ strong.textContent=s.name;small.textContent=s.person;span.append(strong,small);b.append(img,span);
+ b.dataset.index=s.index;
+}
+function filter(){
+ const q=plain(get('q').value),cat=get('category').value;
+ shown=stories.filter(s=>(!cat||s.category===cat)&&plain([s.name,s.person,s.role,s.headline,s.story].join('')).includes(q)).map(x=>x.index);
+ get('none').hidden=shown.length>0;get('people').hidden=!shown.length;
+ set('number',(cat||'全部地点')+' · '+shown.length);
+ [...get('people').children].forEach((b,i)=>b.hidden=!shown.includes(i));
+ get('people').scrollTop=0;
+ if(shown.length&&!shown.includes(active))showPerson(shown[0]);
+}
+function reset(){get('q').value='';get('category').value='';filter();}
+get('reset').onclick=reset;
+get('category').onchange=get('q').oninput=filter;
+get('q').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&shown.length)showPerson(shown[0],true);};
+function cycle(d){
+ const list=shown.length?shown:stories.map(x=>x.index);
+ showPerson(list[(list.indexOf(active)+d+list.length)%list.length]);
+ const b=get('people').children[active];get('people').scrollTop+=b.getBoundingClientRect().top-get('people').getBoundingClientRect().top-5;
+}
+get('prev').onclick=()=>cycle(-1);get('next').onclick=()=>cycle(1);
+filter();showPerson(0);
+trails.forEach((t,i)=>get('routes').add(new Option(pad(i)+'　'+t.name+' · '+t.order.length+' 站',i)));
+function showTrail(){
+ const i=Number(get('routes').value),t=trails[i];
+ set('routeinfo',t.about);get('itinerary').replaceChildren();
+ for(const [j,k] of t.order.entries()){
+  if(j){const a=document.createElement('span');a.textContent='→';get('itinerary').append(a);}
+  const b=choice('itinerary',stories[k].name,()=>{reset();showPerson(k,true);});
+  b.dataset.index=k;b.setAttribute('aria-pressed',String(k===active));
+ }
+ const name='card-'+pad(i);
+ get('card').src=name+'.jpg';get('card').alt=t.name+' · 路线明信片';
+ get('card').parentNode.dataset.full=name+'.png';get('png').href=name+'.png';
+ get('png').download='科大故事-'+pad(i)+'-'+t.name+'.png';
+}
+get('routes').onchange=showTrail;showTrail();
+const box=get('lightbox');
+for(const b of document.querySelectorAll('[data-view],[data-full]'))b.addEventListener('click',()=>{
+ const base=b.querySelector('img');
+ const url=b.dataset.full||base.src,alt=base?.alt||b.textContent.trim();
+ get('large').src=url;get('large').alt=alt;set('caption',alt);get('original').href=url;
+ box.showModal();
+});
+get('close').onclick=()=>box.close();
+box.addEventListener('click',e=>{if(e.target===box)box.close();});
+</script></body></html>
