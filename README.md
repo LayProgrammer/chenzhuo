@@ -1,6 +1,6 @@
 # 河北科技大学 · 三维校园漫游
 
-[**打开校园**](https://layprogrammer.github.io/chenzhuo/)　·　[自由探索](https://layprogrammer.github.io/chenzhuo/#play)　·　[三维漫游](https://layprogrammer.github.io/chenzhuo/#tour)　·　[宣传片《科大，见一面》](https://layprogrammer.github.io/chenzhuo/film/)　·　[环校图鉴](https://layprogrammer.github.io/chenzhuo/guide/)
+[**打开校园**](https://layprogrammer.github.io/chenzhuo/)　·　[手机轻量版](https://layprogrammer.github.io/chenzhuo/lite.html)　·　[自由探索](https://layprogrammer.github.io/chenzhuo/#play)　·　[三维漫游](https://layprogrammer.github.io/chenzhuo/#tour)　·　[宣传片《科大，见一面》](https://layprogrammer.github.io/chenzhuo/film/)　·　[环校图鉴](https://layprogrammer.github.io/chenzhuo/guide/)
 
 [![从北门出发，第一次来，或是想回来。](film/poster.jpg)](https://layprogrammer.github.io/chenzhuo/)
 
@@ -8,9 +8,13 @@
 
 第三版加入自由探索、七种交通工具、48 位虚拟讲解员和九条校园故事路线。直接打开网址即可体验，无需安装或登录。首页不预载宣传片。放映页提供 8 个可跳转章节，片长 2 分 32 秒。
 
-## 微信扫码与手机访问
+## 手机访问与分享 · [v3.0.1](https://github.com/LayProgrammer/chenzhuo/releases/tag/v3.0.1)
 
-手机默认使用「流畅」画质。打开首页就能看光追全景、实景对照、四季短片和环校图鉴。点击漫游或自由探索后才加载实时三维场景。
+[保存入口二维码](https://github.com/LayProgrammer/chenzhuo/releases/download/v3.0.1/chenzhuo-qr.png)　·　[下载分享海报](https://github.com/LayProgrammer/chenzhuo/releases/download/v3.0.1/chenzhuo-poster-v3.0.1.jpg)　·　[下载静态部署包](https://github.com/LayProgrammer/chenzhuo/releases/download/v3.0.1/chenzhuo-pages-v3.0.1.zip)
+
+原海报上的二维码仍可使用。新版将三维程序的压缩下载量从 4.95 MB 降到约 0.57 MB。下载中断时，页面会尝试自动切换到轻量入口。
+
+手机默认使用「流畅」画质。打开首页就能看光追全景、实景对照、四季短片和环校图鉴。进入漫游或自由探索时才加载实时三维场景。想看更细的材质，可以在漫游界面点「景」，把画质切换到「高清」或「原画」。
 
 如果微信里加载中断，可以用[轻量入口](https://layprogrammer.github.io/chenzhuo/lite.html)，也可直达[轻量漫游](https://layprogrammer.github.io/chenzhuo/lite.html#tour)和[轻量探索](https://layprogrammer.github.io/chenzhuo/lite.html#play)。轻量入口把三维程序放在同一页内，降低阴影分辨率并关闭实时水面倒影。实时三维仍需 WebGL 2。若浏览器不支持，请点微信右上角「…」选择「在浏览器打开」，或留在首页浏览全景。
 
